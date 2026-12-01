@@ -1,7 +1,7 @@
 # Jobtrail - Product and Implementation Blueprint
 
 This is the current, as-built specification for the Jobtrail application in
-`implementation/`. Use it as the source of truth when maintaining or recreating
+`03_implementation/`. Use it as the source of truth when maintaining or recreating
 the app. Older design prompts in this file's history described seeded data,
 extra stages, interviews, contacts, and a split analytics pane; those are not
 part of the current product.
@@ -139,17 +139,17 @@ starts empty.
 
 ## Implementation map
 
-- `implementation/src/App.jsx` - shared application state, persistence,
+- `03_implementation/src/App.jsx` - shared application state, persistence,
   navigation, stage changes, and modal wiring.
-- `implementation/src/components/Sidebar.jsx` - navigation and weekly goal.
-- `implementation/src/components/KanbanBoard.jsx` and
+- `03_implementation/src/components/Sidebar.jsx` - navigation and weekly goal.
+- `03_implementation/src/components/KanbanBoard.jsx` and
   `KanbanCard.jsx` - stages, filters, board actions, and cards.
-- `implementation/src/components/AddApplicationModal.jsx` and
+- `03_implementation/src/components/AddApplicationModal.jsx` and
   `ApplicationDetailsModal.jsx` - create, edit, and delete flows.
-- `implementation/src/components/DashboardOverview.jsx` and
+- `03_implementation/src/components/DashboardOverview.jsx` and
   `AnalyticsDashboard.jsx` - live reporting views.
-- `implementation/src/utils/metrics.js` - shared status and metric calculations.
-- `implementation/src/index.css` - dark theme, layout, and responsive styles.
+- `03_implementation/src/utils/metrics.js` - shared status and metric calculations.
+- `03_implementation/src/index.css` - dark theme, layout, and responsive styles.
 
 The app uses React and Vite with JSX, `lucide-react`, native HTML drag-and-drop,
 and the project's CSS styles. Keep the existing component patterns and avoid
@@ -160,7 +160,7 @@ adding another data store or charting dependency for these views.
 From the repository root, run:
 
 ```powershell
-cd implementation
+cd 03_implementation
 npm install
 npm run dev
 ```
