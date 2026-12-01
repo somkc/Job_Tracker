@@ -1,0 +1,202 @@
+- generic [ref=f20e3]:
+  - complementary [ref=f20e4]:
+    - generic [ref=f20e5]:
+      - generic [ref=f20e11]:
+        - text: Jobtrail
+        - generic [ref=f20e12]: YOUR SEARCH, IN MOTION
+      - button "Toggle sidebar" [ref=f20e13] [cursor=pointer]
+    - navigation "Main navigation" [ref=f20e17]:
+      - button "Search Insights" [ref=f20e18] [cursor=pointer]
+      - button "Application Pipeline" [ref=f20e25] [cursor=pointer]
+      - button "Analytics" [ref=f20e32] [cursor=pointer]
+    - generic [ref=f20e37]:
+      - generic [ref=f20e38]: WEEKLY GOAL
+      - generic [ref=f20e44]: 0 / 10 applications
+      - generic [ref=f20e46]: 10 to go this week
+  - main [ref=f20e47]:
+    - generic [ref=f20e48]:
+      - generic [ref=f20e49]:
+        - generic [ref=f20e50]:
+          - text: YOUR WORKSPACE
+          - generic [ref=f20e51]: /
+          - text: ANALYTICS
+        - heading "Analytics Dashboard · Tuesday, December 1" [level=1] [ref=f20e341]
+        - paragraph [ref=f20e53]: Updated from your Application Pipeline, Tuesday, December 1.
+      - button "Add application" [ref=f20e63] [cursor=pointer]
+    - generic [ref=f20e342]:
+      - generic [ref=f20e344]:
+        - generic [ref=f20e345]: LIVE ANALYTICS
+        - heading "Live report summary cards" [level=2] [ref=f20e347]
+      - generic [ref=f20e348]:
+        - generic [ref=f20e349]:
+          - generic [ref=f20e350]: Total applications
+          - strong [ref=f20e354]: "0"
+          - generic [ref=f20e355]: +0 this week
+        - generic [ref=f20e356]:
+          - generic [ref=f20e357]: Response rate
+          - strong [ref=f20e362]: 0%
+          - generic [ref=f20e363]: 0 replies received
+        - generic [ref=f20e364]:
+          - generic [ref=f20e365]: In progress
+          - strong [ref=f20e369]: "0"
+          - generic [ref=f20e370]: Applications moving forward
+        - generic [ref=f20e371]:
+          - generic [ref=f20e372]: Follow-ups due
+          - strong [ref=f20e377]: "0"
+          - generic [ref=f20e378]: Needs a follow-up
+      - generic [ref=f20e379]:
+        - generic [ref=f20e380]:
+          - generic [ref=f20e381]:
+            - generic [ref=f20e382]: LAST 8 WEEKS, BY THE DATE YOU ADDED EACH CARD
+            - heading "Role Match Score" [level=3] [ref=f20e383]
+          - button "View matches" [ref=f20e384] [cursor=pointer]
+        - generic [ref=f20e387]:
+          - generic [ref=f20e388]:
+            - generic [ref=f20e389]: QA / Automation
+            - generic [ref=f20e391]: 0%
+          - generic [ref=f20e392]:
+            - generic [ref=f20e393]: ML / AI Testing
+            - generic [ref=f20e395]: 0%
+          - generic [ref=f20e396]:
+            - generic [ref=f20e397]: Data Test
+            - generic [ref=f20e399]: 0%
+          - generic [ref=f20e400]:
+            - generic [ref=f20e401]: In Progress
+            - generic [ref=f20e403]: 0%
+          - generic [ref=f20e404]:
+            - generic [ref=f20e405]: Offered
+            - generic [ref=f20e407]: 0%
+        - generic [ref=f20e408]: Add applications to see role trends.
+      - generic [ref=f20e411]:
+        - generic [ref=f20e412]:
+          - generic [ref=f20e413]:
+            - generic [ref=f20e414]: CONVERSION
+            - heading "Funnel Breakdown" [level=3] [ref=f20e415]
+          - button "View on board" [ref=f20e416] [cursor=pointer]
+        - generic [ref=f20e419]:
+          - generic [ref=f20e420]:
+            - generic [ref=f20e421]: Applied
+            - generic [ref=f20e422]: "0"
+            - generic [ref=f20e424]: "0"
+          - generic [ref=f20e425]:
+            - generic [ref=f20e426]: In Progress
+            - generic [ref=f20e427]: "0"
+            - generic [ref=f20e429]: "0"
+          - generic [ref=f20e430]:
+            - generic [ref=f20e431]: Follow Up / Hold
+            - generic [ref=f20e432]: "0"
+            - generic [ref=f20e434]: "0"
+          - generic [ref=f20e435]:
+            - generic [ref=f20e436]: Rejected
+            - generic [ref=f20e437]: "0"
+            - generic [ref=f20e439]: "0"
+          - generic [ref=f20e440]:
+            - generic [ref=f20e441]: Offered
+            - generic [ref=f20e442]: "0"
+            - generic [ref=f20e444]: "0"
+      - generic [ref=f20e445]: Calculated from your current application pipeline
+    - generic [ref=f20e167]:
+      - generic [ref=f20e168]: JOBTRAIL ✳ MAKE THE NEXT MOVE
+      - generic [ref=f20e169]: Private by design · Your data stays in this browser
+  - dialog "Add new application" [ref=f20e448]:
+    - generic [ref=f20e449]:
+      - generic [ref=f20e456]:
+        - heading "Add new application" [level=2] [ref=f20e457]
+        - paragraph [ref=f20e458]: One small step closer to your next thing.
+      - button "Close modal" [ref=f20e459] [cursor=pointer]
+    - generic [ref=f20e463]:
+      - generic [ref=f20e464]:
+        - generic [ref=f20e465]:
+          - generic [ref=f20e466]:
+            - generic [ref=f20e467]: "01"
+            - heading "General info" [level=3] [ref=f20e468]
+          - generic [ref=f20e469]:
+            - generic [ref=f20e470]:
+              - generic [ref=f20e471]: Company name *
+              - textbox "Company name *" [active] [ref=f20e472]:
+                - /placeholder: e.g. Google
+            - generic [ref=f20e473]:
+              - generic [ref=f20e474]: Role title *
+              - textbox "Role title *" [ref=f20e475]:
+                - /placeholder: e.g. Senior Frontend Engineer
+            - generic [ref=f20e476]:
+              - generic [ref=f20e477]: Role level
+              - combobox "Role level" [ref=f20e479] [cursor=pointer]:
+                - option "Senior" [selected]
+                - option "Mid"
+                - option "Junior"
+            - generic [ref=f20e480]:
+              - generic [ref=f20e481]: Location / work mode
+              - combobox "Location / work mode" [ref=f20e483] [cursor=pointer]:
+                - option "Remote" [selected]
+                - option "Hybrid"
+                - option "On-site"
+        - generic [ref=f20e484]:
+          - generic [ref=f20e485]:
+            - generic [ref=f20e486]: "02"
+            - heading "Source & tracking" [level=3] [ref=f20e487]
+          - generic [ref=f20e488]:
+            - generic [ref=f20e489]:
+              - generic [ref=f20e490]: Application source
+              - combobox "Application source" [ref=f20e492] [cursor=pointer]:
+                - option "LinkedIn" [selected]
+                - option "Referral"
+                - option "Company Website"
+                - option "Recruiter"
+            - generic [ref=f20e493]:
+              - generic [ref=f20e494]: Job posting URL
+              - textbox "Job posting URL" [ref=f20e495]:
+                - /placeholder: https://...
+            - generic [ref=f20e496]:
+              - generic [ref=f20e497]: Resume used
+              - combobox "Resume used" [ref=f20e499] [cursor=pointer]:
+                - option "Standard Resume" [selected]
+                - option "Tech-focused Resume"
+        - generic [ref=f20e501]:
+          - generic [ref=f20e502]:
+            - generic [ref=f20e503]: "03"
+            - heading "Initial status & dates" [level=3] [ref=f20e504]
+          - generic [ref=f20e505]:
+            - generic [ref=f20e506]:
+              - generic [ref=f20e507]: Date applied
+              - textbox "Date applied" [ref=f20e509]: 2026-12-01
+            - generic [ref=f20e510]:
+              - generic [ref=f20e511]: Current stage
+              - combobox "Current stage" [ref=f20e513] [cursor=pointer]:
+                - option "Applied" [selected]
+                - option "In Progress"
+                - option "Follow Up / Hold"
+                - option "Rejected"
+                - option "Offered"
+            - generic [ref=f20e514]:
+              - generic [ref=f20e515] [cursor=pointer]:
+                - checkbox "✓ Set reminder for follow-up" [checked] [ref=f20e516]
+                - generic [ref=f20e517]: ✓
+                - text: Set reminder for follow-up
+              - generic [ref=f20e518]:
+                - spinbutton [ref=f20e519]: "7"
+                - generic [ref=f20e520]: days after application
+        - generic [ref=f20e521]:
+          - generic [ref=f20e522]:
+            - generic [ref=f20e523]: "04"
+            - heading "Optional details" [level=3] [ref=f20e524]
+          - generic [ref=f20e525]:
+            - generic [ref=f20e526]:
+              - generic [ref=f20e527]: Recruiter contact name
+              - textbox "Recruiter contact name" [ref=f20e528]:
+                - /placeholder: Name (optional)
+            - generic [ref=f20e529]:
+              - generic [ref=f20e530]: Expected salary range
+              - textbox "Expected salary range" [ref=f20e531]:
+                - /placeholder: e.g. $130k – $160k
+            - generic [ref=f20e532]:
+              - generic [ref=f20e533]: Notes
+              - textbox "Notes" [ref=f20e534]:
+                - /placeholder: Anything you want to remember about this role...
+      - generic [ref=f20e535]:
+        - generic [ref=f20e536]: "* Required fields"
+        - generic [ref=f20e537]:
+          - button "Cancel" [ref=f20e538] [cursor=pointer]
+          - button "Create application ↗" [ref=f20e539] [cursor=pointer]:
+            - text: Create application
+            - generic [ref=f20e540]: ↗

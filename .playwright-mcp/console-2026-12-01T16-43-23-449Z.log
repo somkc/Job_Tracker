@@ -1,0 +1,153 @@
+[     101ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:21607
+[  524763ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'HTMLSpanElement'
+    |     property '__reactFiber$lf3r5tjzkg' -> object with constructor 'FiberNode'
+    --- property 'stateNode' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796143302415:56:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796143302415:58
+[  549066ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'HTMLSpanElement'
+    |     property '__reactFiber$lf3r5tjzkg' -> object with constructor 'FiberNode'
+    --- property 'stateNode' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796143302415:56:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796143302415:58
+[  555476ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'HTMLSpanElement'
+    |     property '__reactFiber$lf3r5tjzkg' -> object with constructor 'FiberNode'
+    --- property 'stateNode' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796143302415:56:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796143302415:58
+[  557737ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'HTMLSpanElement'
+    |     property '__reactFiber$lf3r5tjzkg' -> object with constructor 'FiberNode'
+    --- property 'stateNode' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796143302415:56:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796143302415:58
+[  571184ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'HTMLSpanElement'
+    |     property '__reactFiber$lf3r5tjzkg' -> object with constructor 'FiberNode'
+    --- property 'stateNode' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796143302415:56:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796143302415:58
+[  598564ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'HTMLSpanElement'
+    |     property '__reactFiber$lf3r5tjzkg' -> object with constructor 'FiberNode'
+    --- property 'stateNode' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796143302415:56:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796143302415:58
+[  650269ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:21607
+[  703920ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'SVGSVGElement'
+    |     property '__reactFiber$22rzda2d6q6' -> object with constructor 'FiberNode'
+    --- property 'stateNode' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796143302415:56:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796143302415:58
+[ 1074819ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'Window'
+    --- property 'window' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796144477996:56:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796144477996:58
+[ 1261249ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'Window'
+    --- property 'window' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796144664577:56:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796144664577:58
+[ 1738939ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'Window'
+    --- property 'window' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796145142263:64:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796145142263:66
+[ 1739576ms] [ERROR] Unable to persist Jobtrail applications to local storage. TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'Window'
+    --- property 'window' closes the circle
+    at JSON.stringify (<anonymous>)
+    at http://127.0.0.1:5173/src/App.jsx?t=1796145142359:64:46
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:16961:34)
+    at commitPassiveMountOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18204:19)
+    at commitPassiveMountEffects_complete (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18177:17)
+    at commitPassiveMountEffects_begin (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18167:15)
+    at commitPassiveMountEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:18157:11)
+    at flushPassiveEffectsImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19541:11)
+    at flushPassiveEffects (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19498:22)
+    at commitRootImpl (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:19467:13) @ http://127.0.0.1:5173/src/App.jsx?t=1796145142359:66
+[ 2147426ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/chunk-SVG7M4VJ.js?v=49801a68:21607

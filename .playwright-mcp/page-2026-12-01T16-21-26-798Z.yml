@@ -1,0 +1,106 @@
+- generic [ref=f9e3]:
+  - complementary [ref=f9e4]:
+    - generic [ref=f9e5]:
+      - generic [ref=f9e11]:
+        - text: Jobtrail
+        - generic [ref=f9e12]: YOUR SEARCH, IN MOTION
+      - button "Toggle sidebar" [ref=f9e13] [cursor=pointer]
+    - navigation "Main navigation" [ref=f9e17]:
+      - button "Dashboard" [ref=f9e18] [cursor=pointer]
+      - button "Kanban board" [ref=f9e25] [cursor=pointer]
+      - button "Analytics" [active] [ref=f9e32] [cursor=pointer]
+      - button "Interviews" [ref=f9e36] [cursor=pointer]
+    - generic [ref=f9e40]:
+      - generic [ref=f9e41]:
+        - generic [ref=f9e42]: WEEKLY GOAL
+        - generic [ref=f9e48]: 7 / 10 applications
+        - generic [ref=f9e51]: 3 to go this week
+      - generic [ref=f9e52]:
+        - generic [ref=f9e53]: JD
+        - generic [ref=f9e54]:
+          - strong [ref=f9e55]: Jamie Davis
+          - generic [ref=f9e56]: Product candidate
+  - main [ref=f9e58]:
+    - generic [ref=f9e59]:
+      - generic [ref=f9e60]:
+        - generic [ref=f9e61]:
+          - text: YOUR WORKSPACE
+          - generic [ref=f9e62]: /
+          - text: ANALYTICS
+        - heading "Analytics · Tuesday, December 1" [level=1] [ref=f9e1726]
+        - paragraph [ref=f9e64]: See what is working and where to focus next.
+      - button "Add application" [ref=f9e74] [cursor=pointer]
+    - generic [ref=f9e1727]:
+      - generic [ref=f9e1728]:
+        - generic [ref=f9e1729]:
+          - generic [ref=f9e1730]: LIVE ANALYTICS
+          - heading "Analytics Dashboard" [level=2] [ref=f9e1732]
+          - paragraph [ref=f9e1733]: Updated from your Kanban board, Dec 1, 2026
+        - button "Reset to demo data" [ref=f9e1734] [cursor=pointer]
+      - generic [ref=f9e1740]:
+        - generic [ref=f9e1741]:
+          - generic [ref=f9e1742]: Total applications
+          - strong [ref=f9e1746]: "43"
+          - generic [ref=f9e1747]: +7 this week
+        - generic [ref=f9e1748]:
+          - generic [ref=f9e1749]: Response rate
+          - strong [ref=f9e1754]: 37%
+          - generic [ref=f9e1755]: 16 replies received
+        - generic [ref=f9e1756]:
+          - generic [ref=f9e1757]: Interviews booked
+          - strong [ref=f9e1763]: "4"
+          - generic [ref=f9e1764]: In your calendar
+        - generic [ref=f9e1765]:
+          - generic [ref=f9e1766]: Follow-ups due
+          - strong [ref=f9e1771]: "5"
+          - generic [ref=f9e1772]: 7+ days without a reply
+      - generic [ref=f9e1773]:
+        - generic [ref=f9e1774]:
+          - generic [ref=f9e1775]:
+            - generic [ref=f9e1776]: LAST 8 WEEKS, BY THE DATE YOU ADDED EACH CARD
+            - heading "Role Match Score" [level=3] [ref=f9e1777]
+          - button "View matches" [ref=f9e1778] [cursor=pointer]
+        - generic [ref=f9e1781]:
+          - generic [ref=f9e1782]:
+            - generic [ref=f9e1783]: QA / Automation
+            - generic [ref=f9e1786]: 100%
+          - generic [ref=f9e1787]:
+            - generic [ref=f9e1788]: ML / AI Testing
+            - generic [ref=f9e1791]: 72%
+          - generic [ref=f9e1792]:
+            - generic [ref=f9e1793]: Data Test
+            - generic [ref=f9e1796]: 74%
+          - generic [ref=f9e1797]:
+            - generic [ref=f9e1798]: Interviewed
+            - generic [ref=f9e1801]: 9%
+          - generic [ref=f9e1802]:
+            - generic [ref=f9e1803]: Offered
+            - generic [ref=f9e1806]: 2%
+        - generic [ref=f9e1807]: QA / Automation is your strongest lane
+      - generic [ref=f9e1810]:
+        - generic [ref=f9e1811]:
+          - generic [ref=f9e1812]:
+            - generic [ref=f9e1813]: CONVERSION
+            - heading "Funnel Breakdown" [level=3] [ref=f9e1814]
+          - button "View on board" [ref=f9e1815] [cursor=pointer]
+        - generic [ref=f9e1818]:
+          - generic [ref=f9e1819]:
+            - generic [ref=f9e1820]: Applied
+            - generic [ref=f9e1821]: "43"
+            - generic [ref=f9e1824]: "43"
+          - generic [ref=f9e1825]:
+            - generic [ref=f9e1826]: Screened
+            - generic [ref=f9e1827]: "13"
+            - generic [ref=f9e1830]: "13"
+          - generic [ref=f9e1831]:
+            - generic [ref=f9e1832]: Interviewed
+            - generic [ref=f9e1833]: "5"
+            - generic [ref=f9e1836]: "5"
+          - generic [ref=f9e1837]:
+            - generic [ref=f9e1838]: Offered
+            - generic [ref=f9e1839]: "1"
+            - generic [ref=f9e1842]: "1"
+      - generic [ref=f9e1843]: Calculated from your current application pipeline
+    - generic [ref=f9e1723]:
+      - generic [ref=f9e1724]: JOBTRAIL ✳ MAKE THE NEXT MOVE
+      - generic [ref=f9e1725]: Private by design · Your data stays in this browser

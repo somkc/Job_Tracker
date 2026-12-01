@@ -1,0 +1,224 @@
+- generic [ref=f15e3]:
+  - complementary [ref=f15e4]:
+    - generic [ref=f15e5]:
+      - generic [ref=f15e11]:
+        - text: Jobtrail
+        - generic [ref=f15e12]: YOUR SEARCH, IN MOTION
+      - button "Toggle sidebar" [ref=f15e13] [cursor=pointer]
+    - navigation "Main navigation" [ref=f15e17]:
+      - button "Dashboard" [ref=f15e18] [cursor=pointer]
+      - button "Kanban board" [ref=f15e25] [cursor=pointer]
+      - button "Analytics" [ref=f15e32] [cursor=pointer]
+    - generic [ref=f15e36]:
+      - generic [ref=f15e37]:
+        - generic [ref=f15e38]: WEEKLY GOAL
+        - generic [ref=f15e44]: 0 / 10 applications
+        - generic [ref=f15e46]: 10 to go this week
+      - generic [ref=f15e47]:
+        - generic [ref=f15e48]: JD
+        - generic [ref=f15e49]:
+          - strong [ref=f15e50]: Jamie Davis
+          - generic [ref=f15e51]: Product candidate
+  - main [ref=f15e53]:
+    - generic [ref=f15e54]:
+      - generic [ref=f15e55]:
+        - generic [ref=f15e56]:
+          - text: YOUR WORKSPACE
+          - generic [ref=f15e57]: /
+          - text: KANBAN BOARD
+        - heading "Kanban board · Tuesday, December 1" [level=1] [ref=f15e58]
+        - paragraph [ref=f15e59]: Add an application to start building your pipeline.
+      - generic [ref=f15e60]:
+        - generic [ref=f15e61]:
+          - textbox "K" [ref=f15e65]:
+            - /placeholder: Search company or role...
+          - generic [ref=f15e66]: K
+        - button "Add application" [ref=f15e69] [cursor=pointer]
+    - generic [ref=f15e72]:
+      - generic [ref=f15e73]:
+        - generic [ref=f15e74]:
+          - generic [ref=f15e75]: QUICK FILTER
+          - combobox "Filter by source" [ref=f15e79] [cursor=pointer]:
+            - option "All sources" [selected]
+            - option "LinkedIn"
+            - option "Referral"
+            - option "Company Website"
+            - option "Recruiter"
+          - combobox "Filter by resume" [ref=f15e81] [cursor=pointer]:
+            - option "All resumes" [selected]
+            - option "Standard Resume"
+            - option "Tech-focused Resume"
+          - combobox "Filter follow-ups" [ref=f15e83] [cursor=pointer]:
+            - option "Any status" [selected]
+            - option "Due"
+            - option "Not due"
+        - generic [ref=f15e84]:
+          - generic [ref=f15e85]:
+            - textbox "Search role or company..." [ref=f15e89]
+            - generic [ref=f15e90]: ⌘ K
+          - button "Toggle compact board" [ref=f15e91] [cursor=pointer]
+          - button "Add application" [ref=f15e93] [cursor=pointer]
+      - generic [ref=f15e98]:
+        - generic [ref=f15e99]:
+          - generic [ref=f15e100]:
+            - generic [ref=f15e101]:
+              - generic [ref=f15e102]: ↗
+              - heading "Applied" [level=2] [ref=f15e103]
+              - generic [ref=f15e104]: "0"
+            - paragraph [ref=f15e105]: Applications sent
+          - generic [ref=f15e108]:
+            - text: No applications yet
+            - generic [ref=f15e109]: Add one to get started.
+          - button "Add to Applied" [ref=f15e110] [cursor=pointer]
+        - generic [ref=f15e113]:
+          - generic [ref=f15e114]:
+            - generic [ref=f15e115]:
+              - generic [ref=f15e116]: ◌
+              - heading "In Progress" [level=2] [ref=f15e117]
+              - generic [ref=f15e118]: "0"
+            - paragraph [ref=f15e119]: Moving forward
+          - generic [ref=f15e122]:
+            - text: No applications yet
+            - generic [ref=f15e123]: Add one to get started.
+          - button "Add to In Progress" [ref=f15e124] [cursor=pointer]
+        - generic [ref=f15e127]:
+          - generic [ref=f15e128]:
+            - generic [ref=f15e129]:
+              - generic [ref=f15e130]: ↻
+              - heading "Follow Up" [level=2] [ref=f15e131]
+              - generic [ref=f15e132]: "0"
+            - paragraph [ref=f15e133]: Needs a nudge
+          - generic [ref=f15e136]:
+            - text: No applications yet
+            - generic [ref=f15e137]: Add one to get started.
+          - button "Add to Follow Up" [ref=f15e138] [cursor=pointer]
+        - generic [ref=f15e141]:
+          - generic [ref=f15e142]:
+            - generic [ref=f15e143]:
+              - generic [ref=f15e144]: ×
+              - heading "Rejected" [level=2] [ref=f15e145]
+              - generic [ref=f15e146]: "0"
+            - paragraph [ref=f15e147]: Closed out
+          - generic [ref=f15e150]:
+            - text: No applications yet
+            - generic [ref=f15e151]: Add one to get started.
+          - button "Add to Rejected" [ref=f15e152] [cursor=pointer]
+        - generic [ref=f15e155]:
+          - generic [ref=f15e156]:
+            - generic [ref=f15e157]:
+              - generic [ref=f15e158]: ✦
+              - heading "Offered" [level=2] [ref=f15e159]
+              - generic [ref=f15e160]: "0"
+            - paragraph [ref=f15e161]: Offer received
+          - generic [ref=f15e164]:
+            - text: No applications yet
+            - generic [ref=f15e165]: Add one to get started.
+          - button "Add to Offered" [ref=f15e166] [cursor=pointer]
+      - generic [ref=f15e169]:
+        - generic [ref=f15e170]: LIVE PIPELINE
+        - generic [ref=f15e172]: 0 of 0 applications shown · Drag cards between stages to update your pipeline
+    - generic [ref=f15e173]:
+      - generic [ref=f15e174]: JOBTRAIL ✳ MAKE THE NEXT MOVE
+      - generic [ref=f15e175]: Private by design · Your data stays in this browser
+  - dialog "Add new application" [ref=f15e177]:
+    - generic [ref=f15e178]:
+      - generic [ref=f15e185]:
+        - heading "Add new application" [level=2] [ref=f15e186]
+        - paragraph [ref=f15e187]: One small step closer to your next thing.
+      - button "Close modal" [ref=f15e188] [cursor=pointer]
+    - generic [ref=f15e192]:
+      - generic [ref=f15e193]:
+        - generic [ref=f15e194]:
+          - generic [ref=f15e195]:
+            - generic [ref=f15e196]: "01"
+            - heading "General info" [level=3] [ref=f15e197]
+          - generic [ref=f15e198]:
+            - generic [ref=f15e199]:
+              - generic [ref=f15e200]: Company name *
+              - textbox "Company name *" [active] [ref=f15e201]:
+                - /placeholder: e.g. Google
+            - generic [ref=f15e202]:
+              - generic [ref=f15e203]: Role title *
+              - textbox "Role title *" [ref=f15e204]:
+                - /placeholder: e.g. Senior Frontend Engineer
+            - generic [ref=f15e205]:
+              - generic [ref=f15e206]: Role level
+              - combobox "Role level" [ref=f15e208] [cursor=pointer]:
+                - option "Senior" [selected]
+                - option "Mid"
+                - option "Junior"
+            - generic [ref=f15e209]:
+              - generic [ref=f15e210]: Location / work mode
+              - combobox "Location / work mode" [ref=f15e212] [cursor=pointer]:
+                - option "Remote" [selected]
+                - option "Hybrid"
+                - option "On-site"
+        - generic [ref=f15e213]:
+          - generic [ref=f15e214]:
+            - generic [ref=f15e215]: "02"
+            - heading "Source & tracking" [level=3] [ref=f15e216]
+          - generic [ref=f15e217]:
+            - generic [ref=f15e218]:
+              - generic [ref=f15e219]: Application source
+              - combobox "Application source" [ref=f15e221] [cursor=pointer]:
+                - option "LinkedIn" [selected]
+                - option "Referral"
+                - option "Company Website"
+                - option "Recruiter"
+            - generic [ref=f15e222]:
+              - generic [ref=f15e223]: Job posting URL
+              - textbox "Job posting URL" [ref=f15e224]:
+                - /placeholder: https://...
+            - generic [ref=f15e225]:
+              - generic [ref=f15e226]: Resume used
+              - combobox "Resume used" [ref=f15e228] [cursor=pointer]:
+                - option "Standard Resume" [selected]
+                - option "Tech-focused Resume"
+        - generic [ref=f15e230]:
+          - generic [ref=f15e231]:
+            - generic [ref=f15e232]: "03"
+            - heading "Initial status & dates" [level=3] [ref=f15e233]
+          - generic [ref=f15e234]:
+            - generic [ref=f15e235]:
+              - generic [ref=f15e236]: Date applied
+              - textbox "Date applied" [ref=f15e238]: 2026-12-01
+            - generic [ref=f15e239]:
+              - generic [ref=f15e240]: Current stage
+              - combobox "Current stage" [ref=f15e242] [cursor=pointer]:
+                - option "Applied"
+                - option "In Progress"
+                - option "Follow Up" [selected]
+                - option "Rejected"
+                - option "Offered"
+            - generic [ref=f15e243]:
+              - generic [ref=f15e244] [cursor=pointer]:
+                - checkbox "✓ Set reminder for follow-up" [checked] [ref=f15e245]
+                - generic [ref=f15e246]: ✓
+                - text: Set reminder for follow-up
+              - generic [ref=f15e247]:
+                - spinbutton [ref=f15e248]: "7"
+                - generic [ref=f15e249]: days after application
+        - generic [ref=f15e250]:
+          - generic [ref=f15e251]:
+            - generic [ref=f15e252]: "04"
+            - heading "Optional details" [level=3] [ref=f15e253]
+          - generic [ref=f15e254]:
+            - generic [ref=f15e255]:
+              - generic [ref=f15e256]: Recruiter contact name
+              - textbox "Recruiter contact name" [ref=f15e257]:
+                - /placeholder: Name (optional)
+            - generic [ref=f15e258]:
+              - generic [ref=f15e259]: Expected salary range
+              - textbox "Expected salary range" [ref=f15e260]:
+                - /placeholder: e.g. $130k – $160k
+            - generic [ref=f15e261]:
+              - generic [ref=f15e262]: Notes
+              - textbox "Notes" [ref=f15e263]:
+                - /placeholder: Anything you want to remember about this role...
+      - generic [ref=f15e264]:
+        - generic [ref=f15e265]: "* Required fields"
+        - generic [ref=f15e266]:
+          - button "Cancel" [ref=f15e267] [cursor=pointer]
+          - button "Create application ↗" [ref=f15e268] [cursor=pointer]:
+            - text: Create application
+            - generic [ref=f15e269]: ↗

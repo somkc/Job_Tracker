@@ -1,0 +1,116 @@
+- generic [ref=f20e3]:
+  - complementary [ref=f20e4]:
+    - generic [ref=f20e5]:
+      - generic [ref=f20e11]:
+        - text: Jobtrail
+        - generic [ref=f20e12]: YOUR SEARCH, IN MOTION
+      - button "Toggle sidebar" [ref=f20e13] [cursor=pointer]
+    - navigation "Main navigation" [ref=f20e17]:
+      - button "Search Insights" [ref=f20e18] [cursor=pointer]
+      - button "Application Pipeline" [active] [ref=f20e25] [cursor=pointer]
+      - button "Analytics" [ref=f20e32] [cursor=pointer]
+    - generic [ref=f20e37]:
+      - generic [ref=f20e38]: WEEKLY GOAL
+      - generic [ref=f20e44]: 0 / 10 applications
+      - generic [ref=f20e46]: 10 to go this week
+  - main [ref=f20e47]:
+    - generic [ref=f20e48]:
+      - generic [ref=f20e49]:
+        - generic [ref=f20e50]:
+          - text: YOUR WORKSPACE
+          - generic [ref=f20e51]: /
+          - text: APPLICATION PIPELINE
+        - heading "Application Pipeline · Tuesday, December 1" [level=1] [ref=f20e541]
+        - paragraph [ref=f20e53]: Add an application to start building your pipeline.
+      - generic [ref=f20e54]:
+        - generic [ref=f20e542]:
+          - textbox "K" [ref=f20e546]:
+            - /placeholder: Search company or role...
+          - generic [ref=f20e547]: K
+        - button "Add application" [ref=f20e63] [cursor=pointer]
+    - generic [ref=f20e550]:
+      - generic [ref=f20e551]:
+        - generic [ref=f20e552]:
+          - generic [ref=f20e553]: QUICK FILTER
+          - combobox "Filter by source" [ref=f20e557] [cursor=pointer]:
+            - option "All sources" [selected]
+            - option "LinkedIn"
+            - option "Referral"
+            - option "Company Website"
+            - option "Recruiter"
+          - combobox "Filter by resume" [ref=f20e559] [cursor=pointer]:
+            - option "All resumes" [selected]
+            - option "Standard Resume"
+            - option "Tech-focused Resume"
+          - combobox "Filter follow-ups" [ref=f20e561] [cursor=pointer]:
+            - option "Any status" [selected]
+            - option "Due"
+            - option "Not due"
+        - generic [ref=f20e562]:
+          - generic [ref=f20e563]:
+            - textbox "Search role or company..." [ref=f20e567]
+            - generic [ref=f20e568]: ⌘ K
+          - button "Toggle compact board" [ref=f20e569] [cursor=pointer]
+          - button "Add application" [ref=f20e571] [cursor=pointer]
+      - generic [ref=f20e576]:
+        - generic [ref=f20e577]:
+          - generic [ref=f20e578]:
+            - generic [ref=f20e579]:
+              - generic [ref=f20e580]: ↗
+              - heading "Applied" [level=2] [ref=f20e581]
+              - generic [ref=f20e582]: "0"
+            - paragraph [ref=f20e583]: Applications sent
+          - generic [ref=f20e586]:
+            - text: No applications yet
+            - generic [ref=f20e587]: Add one to get started.
+          - button "Add to Applied" [ref=f20e588] [cursor=pointer]
+        - generic [ref=f20e591]:
+          - generic [ref=f20e592]:
+            - generic [ref=f20e593]:
+              - generic [ref=f20e594]: ◌
+              - heading "In Progress" [level=2] [ref=f20e595]
+              - generic [ref=f20e596]: "0"
+            - paragraph [ref=f20e597]: Moving forward
+          - generic [ref=f20e600]:
+            - text: No applications yet
+            - generic [ref=f20e601]: Add one to get started.
+          - button "Add to In Progress" [ref=f20e602] [cursor=pointer]
+        - generic [ref=f20e605]:
+          - generic [ref=f20e606]:
+            - generic [ref=f20e607]:
+              - generic [ref=f20e608]: ↻
+              - heading "Follow Up / Hold" [level=2] [ref=f20e609]
+              - generic [ref=f20e610]: "0"
+            - paragraph [ref=f20e611]: Needs a nudge or a pause
+          - generic [ref=f20e614]:
+            - text: No applications yet
+            - generic [ref=f20e615]: Add one to get started.
+          - button "Add to Follow Up / Hold" [ref=f20e616] [cursor=pointer]
+        - generic [ref=f20e619]:
+          - generic [ref=f20e620]:
+            - generic [ref=f20e621]:
+              - generic [ref=f20e622]: ×
+              - heading "Rejected" [level=2] [ref=f20e623]
+              - generic [ref=f20e624]: "0"
+            - paragraph [ref=f20e625]: Closed out
+          - generic [ref=f20e628]:
+            - text: No applications yet
+            - generic [ref=f20e629]: Add one to get started.
+          - button "Add to Rejected" [ref=f20e630] [cursor=pointer]
+        - generic [ref=f20e633]:
+          - generic [ref=f20e634]:
+            - generic [ref=f20e635]:
+              - generic [ref=f20e636]: ✦
+              - heading "Offered" [level=2] [ref=f20e637]
+              - generic [ref=f20e638]: "0"
+            - paragraph [ref=f20e639]: Offer received
+          - generic [ref=f20e642]:
+            - text: No applications yet
+            - generic [ref=f20e643]: Add one to get started.
+          - button "Add to Offered" [ref=f20e644] [cursor=pointer]
+      - generic [ref=f20e647]:
+        - generic [ref=f20e648]: LIVE PIPELINE
+        - generic [ref=f20e650]: 0 of 0 applications shown · Drag cards between stages to update your pipeline
+    - generic [ref=f20e167]:
+      - generic [ref=f20e168]: JOBTRAIL ✳ MAKE THE NEXT MOVE
+      - generic [ref=f20e169]: Private by design · Your data stays in this browser

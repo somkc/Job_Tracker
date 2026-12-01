@@ -1,0 +1,823 @@
+- generic [ref=f9e3]:
+  - complementary [ref=f9e4]:
+    - generic [ref=f9e5]:
+      - generic [ref=f9e11]:
+        - text: Jobtrail
+        - generic [ref=f9e12]: YOUR SEARCH, IN MOTION
+      - button "Toggle sidebar" [ref=f9e13] [cursor=pointer]
+    - navigation "Main navigation" [ref=f9e17]:
+      - button "Dashboard" [ref=f9e18] [cursor=pointer]
+      - button "Kanban board" [ref=f9e25] [cursor=pointer]
+      - button "Analytics" [ref=f9e32] [cursor=pointer]
+      - button "Interviews" [ref=f9e36] [cursor=pointer]
+    - generic [ref=f9e40]:
+      - generic [ref=f9e41]:
+        - generic [ref=f9e42]: WEEKLY GOAL
+        - generic [ref=f9e48]: 7 / 10 applications
+        - generic [ref=f9e51]: 3 to go this week
+      - generic [ref=f9e52]:
+        - generic [ref=f9e53]: JD
+        - generic [ref=f9e54]:
+          - strong [ref=f9e55]: Jamie Davis
+          - generic [ref=f9e56]: Product candidate
+  - main [ref=f9e58]:
+    - generic [ref=f9e59]:
+      - generic [ref=f9e60]:
+        - generic [ref=f9e61]:
+          - text: YOUR WORKSPACE
+          - generic [ref=f9e62]: /
+          - text: KANBAN BOARD
+        - heading "Kanban board · Tuesday, December 1" [level=1] [ref=f9e63]
+        - paragraph [ref=f9e64]: Every application, moving you one step closer.
+      - generic [ref=f9e65]:
+        - generic [ref=f9e66]:
+          - textbox "K" [ref=f9e70]:
+            - /placeholder: Search company or role...
+          - generic [ref=f9e71]: K
+        - button "Add application" [ref=f9e74] [cursor=pointer]
+    - generic [ref=f9e77]:
+      - generic [ref=f9e78]:
+        - generic [ref=f9e79]:
+          - generic [ref=f9e80]: QUICK FILTER
+          - combobox "Filter by source" [ref=f9e84] [cursor=pointer]:
+            - option "All sources" [selected]
+            - option "LinkedIn"
+            - option "Referral"
+            - option "Company Website"
+            - option "Recruiter"
+          - combobox "Filter by resume" [ref=f9e86] [cursor=pointer]:
+            - option "All resumes" [selected]
+            - option "Standard Resume"
+            - option "Tech-focused Resume"
+          - combobox "Filter follow-ups" [ref=f9e88] [cursor=pointer]:
+            - option "Any status" [selected]
+            - option "Due"
+            - option "Not due"
+        - generic [ref=f9e89]:
+          - generic [ref=f9e90]:
+            - textbox "Search role or company..." [ref=f9e94]
+            - generic [ref=f9e95]: ⌘ K
+          - button "Toggle compact board" [ref=f9e96] [cursor=pointer]
+          - button "Add application" [ref=f9e98] [cursor=pointer]
+      - generic [ref=f9e103]:
+        - generic [ref=f9e104]:
+          - generic [ref=f9e105]:
+            - generic [ref=f9e106]:
+              - generic [ref=f9e107]: ✳
+              - heading "Wishlist / Saved" [level=2] [ref=f9e108]
+              - generic [ref=f9e109]: "3"
+            - paragraph [ref=f9e110]: Worth a closer look
+          - generic [ref=f9e113]:
+            - article "Product Designer at Finch, Wishlist / Saved" [ref=f9e114]:
+              - generic [ref=f9e115]:
+                - generic [ref=f9e116]: ✳
+                - generic [ref=f9e117]:
+                  - heading "Product Designer" [level=3] [ref=f9e118]
+                  - generic [ref=f9e119]: Finch
+                - button "Inspect application" [ref=f9e120] [cursor=pointer]
+              - generic [ref=f9e125]: 1d in stage
+              - generic [ref=f9e130]:
+                - generic [ref=f9e131]: Referral
+                - generic [ref=f9e132]: Tech CV
+                - generic [ref=f9e133]: Senior
+                - generic [ref=f9e134]: Hybrid
+              - generic [ref=f9e135]: Drag to update stage
+            - article "QA Engineer at Orbit, Wishlist / Saved" [ref=f9e147]:
+              - generic [ref=f9e148]:
+                - generic [ref=f9e149]: ◉
+                - generic [ref=f9e150]:
+                  - heading "QA Engineer" [level=3] [ref=f9e151]
+                  - generic [ref=f9e152]: Orbit
+                - button "Inspect application" [ref=f9e153] [cursor=pointer]
+              - generic [ref=f9e158]: 2d in stage
+              - generic [ref=f9e163]:
+                - generic [ref=f9e164]: LinkedIn
+                - generic [ref=f9e165]: Standard CV
+                - generic [ref=f9e166]: Mid
+                - generic [ref=f9e167]: Remote
+              - generic [ref=f9e168]: Drag to update stage
+            - article "ML Engineer at Databricks, Wishlist / Saved" [ref=f9e180]:
+              - generic [ref=f9e181]:
+                - generic [ref=f9e182]: D
+                - generic [ref=f9e183]:
+                  - heading "ML Engineer" [level=3] [ref=f9e184]
+                  - generic [ref=f9e185]: Databricks
+                - button "Inspect application" [ref=f9e186] [cursor=pointer]
+              - generic [ref=f9e191]: 3d in stage
+              - generic [ref=f9e196]:
+                - generic [ref=f9e197]: Company Website
+                - generic [ref=f9e198]: Tech CV
+                - generic [ref=f9e199]: Mid
+                - generic [ref=f9e200]: Hybrid
+              - generic [ref=f9e201]: Drag to update stage
+          - button "Add to Wishlist" [ref=f9e213] [cursor=pointer]
+        - generic [ref=f9e216]:
+          - generic [ref=f9e217]:
+            - generic [ref=f9e218]:
+              - generic [ref=f9e219]: ↗
+              - heading "Applied" [level=2] [ref=f9e220]
+              - generic [ref=f9e221]: "9"
+            - paragraph [ref=f9e222]: Application sent
+            - generic [ref=f9e225]:
+              - generic [ref=f9e226]: "!"
+              - text: 1 follow-up due
+          - generic [ref=f9e227]:
+            - article "Automation Engineer at TCS, Applied" [ref=f9e228]:
+              - generic [ref=f9e229]:
+                - generic [ref=f9e230]: T
+                - generic [ref=f9e231]:
+                  - heading "Automation Engineer" [level=3] [ref=f9e232]
+                  - generic [ref=f9e233]: TCS
+                - button "Inspect application" [ref=f9e234] [cursor=pointer]
+              - generic [ref=f9e239]: 0d in stage
+              - generic [ref=f9e244]:
+                - generic [ref=f9e245]: LinkedIn
+                - generic [ref=f9e246]: Standard CV
+                - generic [ref=f9e247]: Senior
+                - generic [ref=f9e248]: Remote
+              - generic [ref=f9e249]: Drag to update stage
+            - article "AI Research Engineer at OpenAI, Applied" [ref=f9e261]:
+              - generic [ref=f9e262]:
+                - generic [ref=f9e263]: ◎
+                - generic [ref=f9e264]:
+                  - heading "AI Research Engineer" [level=3] [ref=f9e265]
+                  - generic [ref=f9e266]: OpenAI
+                - button "Inspect application" [ref=f9e267] [cursor=pointer]
+              - generic [ref=f9e272]: 2d in stage
+              - generic [ref=f9e277]:
+                - generic [ref=f9e278]: Referral
+                - generic [ref=f9e279]: Tech CV
+                - generic [ref=f9e280]: Senior
+                - generic [ref=f9e281]: Remote
+              - generic [ref=f9e282]: Drag to update stage
+            - article "Backend Engineer at Stripe, Applied" [ref=f9e294]:
+              - generic [ref=f9e295]:
+                - generic [ref=f9e296]: S
+                - generic [ref=f9e297]:
+                  - heading "Backend Engineer" [level=3] [ref=f9e298]
+                  - generic [ref=f9e299]: Stripe
+                - button "Inspect application" [ref=f9e300] [cursor=pointer]
+              - generic [ref=f9e305]: 4d in stage
+              - generic [ref=f9e310]:
+                - generic [ref=f9e311]: LinkedIn
+                - generic [ref=f9e312]: Standard CV
+                - generic [ref=f9e313]: Mid
+                - generic [ref=f9e314]: Hybrid
+              - generic [ref=f9e315]: Drag to update stage
+            - article "Cloud Architect at AWS, Applied" [ref=f9e327]:
+              - generic [ref=f9e328]:
+                - generic [ref=f9e329]: a
+                - generic [ref=f9e330]:
+                  - heading "Cloud Architect" [level=3] [ref=f9e331]
+                  - generic [ref=f9e332]: AWS
+                - button "Inspect application" [ref=f9e333] [cursor=pointer]
+              - generic [ref=f9e338]: 9d in stage
+              - generic [ref=f9e343]: Follow-up due
+              - generic [ref=f9e346]:
+                - generic [ref=f9e347]: LinkedIn
+                - generic [ref=f9e348]: Tech CV
+                - generic [ref=f9e349]: Mid
+                - generic [ref=f9e350]: Remote
+              - generic [ref=f9e351]: Drag to update stage
+            - article "Product Engineer at Notion, Applied" [ref=f9e363]:
+              - generic [ref=f9e364]:
+                - generic [ref=f9e365]: "N"
+                - generic [ref=f9e366]:
+                  - heading "Product Engineer" [level=3] [ref=f9e367]
+                  - generic [ref=f9e368]: Notion
+                - button "Inspect application" [ref=f9e369] [cursor=pointer]
+              - generic [ref=f9e374]: 3d in stage
+              - generic [ref=f9e379]:
+                - generic [ref=f9e380]: Company Website
+                - generic [ref=f9e381]: Tech CV
+                - generic [ref=f9e382]: Senior
+                - generic [ref=f9e383]: Hybrid
+              - generic [ref=f9e384]: Drag to update stage
+            - article "Frontend Engineer at Linear, Applied" [ref=f9e396]:
+              - generic [ref=f9e397]:
+                - generic [ref=f9e398]: L
+                - generic [ref=f9e399]:
+                  - heading "Frontend Engineer" [level=3] [ref=f9e400]
+                  - generic [ref=f9e401]: Linear
+                - button "Inspect application" [ref=f9e402] [cursor=pointer]
+              - generic [ref=f9e407]: 5d in stage
+              - generic [ref=f9e412]:
+                - generic [ref=f9e413]: Recruiter
+                - generic [ref=f9e414]: Standard CV
+                - generic [ref=f9e415]: Mid
+                - generic [ref=f9e416]: Remote
+              - generic [ref=f9e417]: Drag to update stage
+            - article "Design Systems Engineer at Figma, Applied" [ref=f9e429]:
+              - generic [ref=f9e430]:
+                - generic [ref=f9e431]: F
+                - generic [ref=f9e432]:
+                  - heading "Design Systems Engineer" [level=3] [ref=f9e433]
+                  - generic [ref=f9e434]: Figma
+                - button "Inspect application" [ref=f9e435] [cursor=pointer]
+              - generic [ref=f9e440]: 4d in stage
+              - generic [ref=f9e445]:
+                - generic [ref=f9e446]: Referral
+                - generic [ref=f9e447]: Tech CV
+                - generic [ref=f9e448]: Mid
+                - generic [ref=f9e449]: Hybrid
+              - generic [ref=f9e450]: Drag to update stage
+            - article "QA Automation Engineer at Datadog, Applied" [ref=f9e462]:
+              - generic [ref=f9e463]:
+                - generic [ref=f9e464]: D
+                - generic [ref=f9e465]:
+                  - heading "QA Automation Engineer" [level=3] [ref=f9e466]
+                  - generic [ref=f9e467]: Datadog
+                - button "Inspect application" [ref=f9e468] [cursor=pointer]
+              - generic [ref=f9e473]: 2d in stage
+              - generic [ref=f9e478]:
+                - generic [ref=f9e479]: LinkedIn
+                - generic [ref=f9e480]: Standard CV
+                - generic [ref=f9e481]: Senior
+                - generic [ref=f9e482]: Remote
+              - generic [ref=f9e483]: Drag to update stage
+            - article "QA Engineer at Asana, Applied" [ref=f9e495]:
+              - generic [ref=f9e496]:
+                - generic [ref=f9e497]: A
+                - generic [ref=f9e498]:
+                  - heading "QA Engineer" [level=3] [ref=f9e499]
+                  - generic [ref=f9e500]: Asana
+                - button "Inspect application" [ref=f9e501] [cursor=pointer]
+              - generic [ref=f9e506]: 1d in stage
+              - generic [ref=f9e511]:
+                - generic [ref=f9e512]: LinkedIn
+                - generic [ref=f9e513]: Standard CV
+                - generic [ref=f9e514]: Senior
+                - generic [ref=f9e515]: Remote
+              - generic [ref=f9e516]: Drag to update stage
+          - button "Add to Applied" [ref=f9e528] [cursor=pointer]
+        - generic [ref=f9e531]:
+          - generic [ref=f9e532]:
+            - generic [ref=f9e533]:
+              - generic [ref=f9e534]: ◌
+              - heading "Screening / Assessment" [level=2] [ref=f9e535]
+              - generic [ref=f9e536]: "5"
+            - paragraph [ref=f9e537]: In the pipeline
+            - generic [ref=f9e540]:
+              - generic [ref=f9e541]: "!"
+              - text: 1 follow-up due
+          - generic [ref=f9e542]:
+            - article "SDET / QA Automation at Acme Corp, Screening / Assessment" [ref=f9e543]:
+              - generic [ref=f9e544]:
+                - generic [ref=f9e545]: A
+                - generic [ref=f9e546]:
+                  - heading "SDET / QA Automation" [level=3] [ref=f9e547]
+                  - generic [ref=f9e548]: Acme Corp
+                - button "Inspect application" [ref=f9e549] [cursor=pointer]
+              - generic [ref=f9e554]: Screening
+              - generic [ref=f9e556]: 3d in stage
+              - generic [ref=f9e561]:
+                - generic [ref=f9e562]: Referral
+                - generic [ref=f9e563]: Tech CV
+                - generic [ref=f9e564]: Mid
+                - generic [ref=f9e565]: Hybrid
+              - generic [ref=f9e566]: Drag to update stage
+            - article "ML Engineer at Nova Labs, Screening / Assessment" [ref=f9e578]:
+              - generic [ref=f9e579]:
+                - generic [ref=f9e580]: "N"
+                - generic [ref=f9e581]:
+                  - heading "ML Engineer" [level=3] [ref=f9e582]
+                  - generic [ref=f9e583]: Nova Labs
+                - button "Inspect application" [ref=f9e584] [cursor=pointer]
+              - generic [ref=f9e589]: Screening
+              - generic [ref=f9e591]: 5d in stage
+              - generic [ref=f9e596]:
+                - generic [ref=f9e597]: Recruiter
+                - generic [ref=f9e598]: Tech CV
+                - generic [ref=f9e599]: Mid
+                - generic [ref=f9e600]: Remote
+              - generic [ref=f9e601]: Drag to update stage
+            - article "Data Analyst at Orbit, Screening / Assessment" [ref=f9e613]:
+              - generic [ref=f9e614]:
+                - generic [ref=f9e615]: ◉
+                - generic [ref=f9e616]:
+                  - heading "Data Analyst" [level=3] [ref=f9e617]
+                  - generic [ref=f9e618]: Orbit
+                - button "Inspect application" [ref=f9e619] [cursor=pointer]
+              - generic [ref=f9e624]: Screening
+              - generic [ref=f9e626]: 7d in stage
+              - generic [ref=f9e631]: Follow-up due
+              - generic [ref=f9e634]:
+                - generic [ref=f9e635]: LinkedIn
+                - generic [ref=f9e636]: Standard CV
+                - generic [ref=f9e637]: Senior
+                - generic [ref=f9e638]: Hybrid
+              - generic [ref=f9e639]: Drag to update stage
+            - article "Frontend Engineer at Vercel, Screening / Assessment" [ref=f9e651]:
+              - generic [ref=f9e652]:
+                - generic [ref=f9e653]: ▲
+                - generic [ref=f9e654]:
+                  - heading "Frontend Engineer" [level=3] [ref=f9e655]
+                  - generic [ref=f9e656]: Vercel
+                - button "Inspect application" [ref=f9e657] [cursor=pointer]
+              - generic [ref=f9e662]: Screening
+              - generic [ref=f9e664]: 2d in stage
+              - generic [ref=f9e669]:
+                - generic [ref=f9e670]: Company Website
+                - generic [ref=f9e671]: Tech CV
+                - generic [ref=f9e672]: Mid
+                - generic [ref=f9e673]: Remote
+              - generic [ref=f9e674]: Drag to update stage
+            - article "Senior Test Engineer at GitHub, Screening / Assessment" [ref=f9e686]:
+              - generic [ref=f9e687]:
+                - generic [ref=f9e688]: G
+                - generic [ref=f9e689]:
+                  - heading "Senior Test Engineer" [level=3] [ref=f9e690]
+                  - generic [ref=f9e691]: GitHub
+                - button "Inspect application" [ref=f9e692] [cursor=pointer]
+              - generic [ref=f9e697]: Screening
+              - generic [ref=f9e699]: 4d in stage
+              - generic [ref=f9e704]:
+                - generic [ref=f9e705]: Referral
+                - generic [ref=f9e706]: Standard CV
+                - generic [ref=f9e707]: Mid
+                - generic [ref=f9e708]: Hybrid
+              - generic [ref=f9e709]: Drag to update stage
+          - button "Add to Screening" [ref=f9e721] [cursor=pointer]
+        - generic [ref=f9e724]:
+          - generic [ref=f9e725]:
+            - generic [ref=f9e726]:
+              - generic [ref=f9e727]: ✦
+              - heading "Interviewing" [level=2] [ref=f9e728]
+              - generic [ref=f9e729]: "4"
+            - paragraph [ref=f9e730]: Make it count
+            - generic [ref=f9e733]:
+              - generic [ref=f9e734]: "!"
+              - text: 2 follow-ups due
+          - generic [ref=f9e735]:
+            - article "Backend Developer at Apple, Interviewing" [ref=f9e736]:
+              - generic [ref=f9e737]:
+                - generic [ref=f9e738]: ◉
+                - generic [ref=f9e739]:
+                  - heading "Backend Developer" [level=3] [ref=f9e740]
+                  - generic [ref=f9e741]: Apple
+                - button "Inspect application" [ref=f9e742] [cursor=pointer]
+              - generic [ref=f9e747]: Interview
+              - generic [ref=f9e749]: 5d in stage
+              - generic [ref=f9e754]:
+                - generic [ref=f9e755]: Referral
+                - generic [ref=f9e756]: Tech CV
+                - generic [ref=f9e757]: Senior
+                - generic [ref=f9e758]: Remote
+              - generic [ref=f9e759]: Drag to update stage
+            - article "Product Designer at Figma, Interviewing" [ref=f9e771]:
+              - generic [ref=f9e772]:
+                - generic [ref=f9e773]: F
+                - generic [ref=f9e774]:
+                  - heading "Product Designer" [level=3] [ref=f9e775]
+                  - generic [ref=f9e776]: Figma
+                - button "Inspect application" [ref=f9e777] [cursor=pointer]
+              - generic [ref=f9e782]: Interview
+              - generic [ref=f9e784]: 8d in stage
+              - generic [ref=f9e789]: Follow-up due
+              - generic [ref=f9e792]:
+                - generic [ref=f9e793]: Recruiter
+                - generic [ref=f9e794]: Standard CV
+                - generic [ref=f9e795]: Mid
+                - generic [ref=f9e796]: Hybrid
+              - generic [ref=f9e797]: Drag to update stage
+            - article "Security QA Engineer at CrowdStrike, Interviewing" [ref=f9e809]:
+              - generic [ref=f9e810]:
+                - generic [ref=f9e811]: C
+                - generic [ref=f9e812]:
+                  - heading "Security QA Engineer" [level=3] [ref=f9e813]
+                  - generic [ref=f9e814]: CrowdStrike
+                - button "Inspect application" [ref=f9e815] [cursor=pointer]
+              - generic [ref=f9e820]: Interview
+              - generic [ref=f9e822]: 8d in stage
+              - generic [ref=f9e827]: Follow-up due
+              - generic [ref=f9e830]:
+                - generic [ref=f9e831]: LinkedIn
+                - generic [ref=f9e832]: Tech CV
+                - generic [ref=f9e833]: Mid
+                - generic [ref=f9e834]: Remote
+              - generic [ref=f9e835]: Drag to update stage
+            - article "QA Lead at Nova Labs, Interviewing" [ref=f9e847]:
+              - generic [ref=f9e848]:
+                - generic [ref=f9e849]: "N"
+                - generic [ref=f9e850]:
+                  - heading "QA Lead" [level=3] [ref=f9e851]
+                  - generic [ref=f9e852]: Nova Labs
+                - button "Inspect application" [ref=f9e853] [cursor=pointer]
+              - generic [ref=f9e858]: Interview
+              - generic [ref=f9e860]: 3d in stage
+              - generic [ref=f9e865]:
+                - generic [ref=f9e866]: Company Website
+                - generic [ref=f9e867]: Standard CV
+                - generic [ref=f9e868]: Senior
+                - generic [ref=f9e869]: Hybrid
+              - generic [ref=f9e870]: Drag to update stage
+          - button "Add to Interviewing" [ref=f9e882] [cursor=pointer]
+        - generic [ref=f9e885]:
+          - generic [ref=f9e886]:
+            - generic [ref=f9e887]:
+              - generic [ref=f9e888]: Ⅱ
+              - heading "On Hold / Paused" [level=2] [ref=f9e889]
+              - generic [ref=f9e890]: "3"
+            - paragraph [ref=f9e891]: Waiting on a signal
+            - generic [ref=f9e894]:
+              - generic [ref=f9e895]: "!"
+              - text: 1 follow-up due
+          - generic [ref=f9e896]:
+            - article "Cloud Architect at AWS, On Hold / Paused" [ref=f9e897]:
+              - generic [ref=f9e898]:
+                - generic [ref=f9e899]: a
+                - generic [ref=f9e900]:
+                  - heading "Cloud Architect" [level=3] [ref=f9e901]
+                  - generic [ref=f9e902]: AWS
+                - button "Inspect application" [ref=f9e903] [cursor=pointer]
+              - generic [ref=f9e908]:
+                - generic [ref=f9e909]: Paused
+                - generic [ref=f9e910]: Hiring freeze
+              - generic [ref=f9e911]: 4d in stage
+              - generic [ref=f9e916]:
+                - generic [ref=f9e917]: LinkedIn
+                - generic [ref=f9e918]: Tech CV
+                - generic [ref=f9e919]: Mid
+                - generic [ref=f9e920]: Remote
+              - generic [ref=f9e921]: Drag to update stage
+            - article "Test Architect at Google, On Hold / Paused" [ref=f9e933]:
+              - generic [ref=f9e934]:
+                - generic [ref=f9e935]: G
+                - generic [ref=f9e936]:
+                  - heading "Test Architect" [level=3] [ref=f9e937]
+                  - generic [ref=f9e938]: Google
+                - button "Inspect application" [ref=f9e939] [cursor=pointer]
+              - generic [ref=f9e944]:
+                - generic [ref=f9e945]: Paused
+                - generic [ref=f9e946]: Decision pending
+              - generic [ref=f9e947]: 8d in stage
+              - generic [ref=f9e952]: Follow-up due
+              - generic [ref=f9e955]:
+                - generic [ref=f9e956]: LinkedIn
+                - generic [ref=f9e957]: Standard CV
+                - generic [ref=f9e958]: Mid
+                - generic [ref=f9e959]: Hybrid
+              - generic [ref=f9e960]: Drag to update stage
+            - article "Developer Advocate at Vercel, On Hold / Paused" [ref=f9e972]:
+              - generic [ref=f9e973]:
+                - generic [ref=f9e974]: ▲
+                - generic [ref=f9e975]:
+                  - heading "Developer Advocate" [level=3] [ref=f9e976]
+                  - generic [ref=f9e977]: Vercel
+                - button "Inspect application" [ref=f9e978] [cursor=pointer]
+              - generic [ref=f9e983]:
+                - generic [ref=f9e984]: Paused
+                - generic [ref=f9e985]: Team restructure
+              - generic [ref=f9e986]: 4d in stage
+              - generic [ref=f9e991]:
+                - generic [ref=f9e992]: Referral
+                - generic [ref=f9e993]: Tech CV
+                - generic [ref=f9e994]: Senior
+                - generic [ref=f9e995]: Remote
+              - generic [ref=f9e996]: Drag to update stage
+          - button "Add to On Hold" [ref=f9e1008] [cursor=pointer]
+        - generic [ref=f9e1011]:
+          - generic [ref=f9e1012]:
+            - generic [ref=f9e1013]:
+              - generic [ref=f9e1014]: ♧
+              - heading "Offer" [level=2] [ref=f9e1015]
+              - generic [ref=f9e1016]: "1"
+            - paragraph [ref=f9e1017]: The good part
+          - article "Solutions Architect at HashiCorp, Offer" [ref=f9e1021]:
+            - generic [ref=f9e1022]:
+              - generic [ref=f9e1023]: H
+              - generic [ref=f9e1024]:
+                - heading "Solutions Architect" [level=3] [ref=f9e1025]
+                - generic [ref=f9e1026]: HashiCorp
+              - button "Inspect application" [ref=f9e1027] [cursor=pointer]
+            - generic [ref=f9e1032]:
+              - generic [ref=f9e1033]: 1d in stage
+              - generic [ref=f9e1037]: $160k base + $20k bonus
+            - generic [ref=f9e1038]:
+              - generic [ref=f9e1039]: Recruiter
+              - generic [ref=f9e1040]: Tech CV
+              - generic [ref=f9e1041]: Mid
+              - generic [ref=f9e1042]: Hybrid
+            - generic [ref=f9e1043]: Drag to update stage
+          - button "Add to Offer" [ref=f9e1055] [cursor=pointer]
+        - generic [ref=f9e1058]:
+          - generic [ref=f9e1059]:
+            - generic [ref=f9e1060]:
+              - generic [ref=f9e1061]: ×
+              - heading "Closed / Rejected" [level=2] [ref=f9e1062]
+              - generic [ref=f9e1063]: "18"
+            - paragraph [ref=f9e1064]: Keep moving forward
+          - generic [ref=f9e1067]:
+            - article "QA Engineer at Meta, Closed / Rejected" [ref=f9e1068]:
+              - generic [ref=f9e1069]:
+                - generic [ref=f9e1070]: M
+                - generic [ref=f9e1071]:
+                  - heading "QA Engineer" [level=3] [ref=f9e1072]
+                  - generic [ref=f9e1073]: Meta
+                - button "Inspect application" [ref=f9e1074] [cursor=pointer]
+              - generic [ref=f9e1079]:
+                - generic [ref=f9e1080]: Closed
+                - generic [ref=f9e1081]: Role mismatch
+              - generic [ref=f9e1082]: 18d in stage
+              - generic [ref=f9e1087]:
+                - generic [ref=f9e1088]: Referral
+                - generic [ref=f9e1089]: Standard CV
+                - generic [ref=f9e1090]: Mid
+                - generic [ref=f9e1091]: Remote
+              - generic [ref=f9e1092]: Drag to update stage
+            - article "Senior SDET at Netflix, Closed / Rejected" [ref=f9e1104]:
+              - generic [ref=f9e1105]:
+                - generic [ref=f9e1106]: "N"
+                - generic [ref=f9e1107]:
+                  - heading "Senior SDET" [level=3] [ref=f9e1108]
+                  - generic [ref=f9e1109]: Netflix
+                - button "Inspect application" [ref=f9e1110] [cursor=pointer]
+              - generic [ref=f9e1115]:
+                - generic [ref=f9e1116]: Closed
+                - generic [ref=f9e1117]: Overqualified
+              - generic [ref=f9e1118]: 24d in stage
+              - generic [ref=f9e1123]:
+                - generic [ref=f9e1124]: LinkedIn
+                - generic [ref=f9e1125]: Tech CV
+                - generic [ref=f9e1126]: Senior
+                - generic [ref=f9e1127]: Hybrid
+              - generic [ref=f9e1128]: Drag to update stage
+            - article "Automation Engineer at Adobe, Closed / Rejected" [ref=f9e1140]:
+              - generic [ref=f9e1141]:
+                - generic [ref=f9e1142]: A
+                - generic [ref=f9e1143]:
+                  - heading "Automation Engineer" [level=3] [ref=f9e1144]
+                  - generic [ref=f9e1145]: Adobe
+                - button "Inspect application" [ref=f9e1146] [cursor=pointer]
+              - generic [ref=f9e1151]:
+                - generic [ref=f9e1152]: Closed
+                - generic [ref=f9e1153]: No response
+              - generic [ref=f9e1154]: 32d in stage
+              - generic [ref=f9e1159]:
+                - generic [ref=f9e1160]: Company Website
+                - generic [ref=f9e1161]: Standard CV
+                - generic [ref=f9e1162]: Mid
+                - generic [ref=f9e1163]: Remote
+              - generic [ref=f9e1164]: Drag to update stage
+            - article "Software Engineer at Shopify, Closed / Rejected" [ref=f9e1176]:
+              - generic [ref=f9e1177]:
+                - generic [ref=f9e1178]: S
+                - generic [ref=f9e1179]:
+                  - heading "Software Engineer" [level=3] [ref=f9e1180]
+                  - generic [ref=f9e1181]: Shopify
+                - button "Inspect application" [ref=f9e1182] [cursor=pointer]
+              - generic [ref=f9e1187]:
+                - generic [ref=f9e1188]: Closed
+                - generic [ref=f9e1189]: Role mismatch
+              - generic [ref=f9e1190]: 13d in stage
+              - generic [ref=f9e1195]:
+                - generic [ref=f9e1196]: Referral
+                - generic [ref=f9e1197]: Tech CV
+                - generic [ref=f9e1198]: Mid
+                - generic [ref=f9e1199]: Hybrid
+              - generic [ref=f9e1200]: Drag to update stage
+            - article "Data Analyst at Atlassian, Closed / Rejected" [ref=f9e1212]:
+              - generic [ref=f9e1213]:
+                - generic [ref=f9e1214]: A
+                - generic [ref=f9e1215]:
+                  - heading "Data Analyst" [level=3] [ref=f9e1216]
+                  - generic [ref=f9e1217]: Atlassian
+                - button "Inspect application" [ref=f9e1218] [cursor=pointer]
+              - generic [ref=f9e1223]:
+                - generic [ref=f9e1224]: Closed
+                - generic [ref=f9e1225]: No response
+              - generic [ref=f9e1226]: 14d in stage
+              - generic [ref=f9e1231]:
+                - generic [ref=f9e1232]: Company Website
+                - generic [ref=f9e1233]: Standard CV
+                - generic [ref=f9e1234]: Senior
+                - generic [ref=f9e1235]: Hybrid
+              - generic [ref=f9e1236]: Drag to update stage
+            - article "SDET at Coinbase, Closed / Rejected" [ref=f9e1248]:
+              - generic [ref=f9e1249]:
+                - generic [ref=f9e1250]: C
+                - generic [ref=f9e1251]:
+                  - heading "SDET" [level=3] [ref=f9e1252]
+                  - generic [ref=f9e1253]: Coinbase
+                - button "Inspect application" [ref=f9e1254] [cursor=pointer]
+              - generic [ref=f9e1259]:
+                - generic [ref=f9e1260]: Closed
+                - generic [ref=f9e1261]: No response
+              - generic [ref=f9e1262]: 15d in stage
+              - generic [ref=f9e1267]:
+                - generic [ref=f9e1268]: Recruiter
+                - generic [ref=f9e1269]: Tech CV
+                - generic [ref=f9e1270]: Mid
+                - generic [ref=f9e1271]: Remote
+              - generic [ref=f9e1272]: Drag to update stage
+            - article "Product Designer at Snowflake, Closed / Rejected" [ref=f9e1284]:
+              - generic [ref=f9e1285]:
+                - generic [ref=f9e1286]: S
+                - generic [ref=f9e1287]:
+                  - heading "Product Designer" [level=3] [ref=f9e1288]
+                  - generic [ref=f9e1289]: Snowflake
+                - button "Inspect application" [ref=f9e1290] [cursor=pointer]
+              - generic [ref=f9e1295]:
+                - generic [ref=f9e1296]: Closed
+                - generic [ref=f9e1297]: No response
+              - generic [ref=f9e1298]: 16d in stage
+              - generic [ref=f9e1303]:
+                - generic [ref=f9e1304]: LinkedIn
+                - generic [ref=f9e1305]: Standard CV
+                - generic [ref=f9e1306]: Senior
+                - generic [ref=f9e1307]: Hybrid
+              - generic [ref=f9e1308]: Drag to update stage
+            - article "Automation Engineer at Twilio, Closed / Rejected" [ref=f9e1320]:
+              - generic [ref=f9e1321]:
+                - generic [ref=f9e1322]: T
+                - generic [ref=f9e1323]:
+                  - heading "Automation Engineer" [level=3] [ref=f9e1324]
+                  - generic [ref=f9e1325]: Twilio
+                - button "Inspect application" [ref=f9e1326] [cursor=pointer]
+              - generic [ref=f9e1331]:
+                - generic [ref=f9e1332]: Closed
+                - generic [ref=f9e1333]: No response
+              - generic [ref=f9e1334]: 17d in stage
+              - generic [ref=f9e1339]:
+                - generic [ref=f9e1340]: Referral
+                - generic [ref=f9e1341]: Tech CV
+                - generic [ref=f9e1342]: Mid
+                - generic [ref=f9e1343]: Hybrid
+              - generic [ref=f9e1344]: Drag to update stage
+            - article "QA Engineer at Slack, Closed / Rejected" [ref=f9e1356]:
+              - generic [ref=f9e1357]:
+                - generic [ref=f9e1358]: S
+                - generic [ref=f9e1359]:
+                  - heading "QA Engineer" [level=3] [ref=f9e1360]
+                  - generic [ref=f9e1361]: Slack
+                - button "Inspect application" [ref=f9e1362] [cursor=pointer]
+              - generic [ref=f9e1367]:
+                - generic [ref=f9e1368]: Closed
+                - generic [ref=f9e1369]: No response
+              - generic [ref=f9e1370]: 18d in stage
+              - generic [ref=f9e1375]:
+                - generic [ref=f9e1376]: Company Website
+                - generic [ref=f9e1377]: Standard CV
+                - generic [ref=f9e1378]: Senior
+                - generic [ref=f9e1379]: Remote
+              - generic [ref=f9e1380]: Drag to update stage
+            - article "Software Engineer at Dropbox, Closed / Rejected" [ref=f9e1392]:
+              - generic [ref=f9e1393]:
+                - generic [ref=f9e1394]: D
+                - generic [ref=f9e1395]:
+                  - heading "Software Engineer" [level=3] [ref=f9e1396]
+                  - generic [ref=f9e1397]: Dropbox
+                - button "Inspect application" [ref=f9e1398] [cursor=pointer]
+              - generic [ref=f9e1403]:
+                - generic [ref=f9e1404]: Closed
+                - generic [ref=f9e1405]: No response
+              - generic [ref=f9e1406]: 19d in stage
+              - generic [ref=f9e1411]:
+                - generic [ref=f9e1412]: Recruiter
+                - generic [ref=f9e1413]: Tech CV
+                - generic [ref=f9e1414]: Mid
+                - generic [ref=f9e1415]: Hybrid
+              - generic [ref=f9e1416]: Drag to update stage
+            - article "Data Analyst at Uber, Closed / Rejected" [ref=f9e1428]:
+              - generic [ref=f9e1429]:
+                - generic [ref=f9e1430]: U
+                - generic [ref=f9e1431]:
+                  - heading "Data Analyst" [level=3] [ref=f9e1432]
+                  - generic [ref=f9e1433]: Uber
+                - button "Inspect application" [ref=f9e1434] [cursor=pointer]
+              - generic [ref=f9e1439]:
+                - generic [ref=f9e1440]: Closed
+                - generic [ref=f9e1441]: No response
+              - generic [ref=f9e1442]: 20d in stage
+              - generic [ref=f9e1447]:
+                - generic [ref=f9e1448]: LinkedIn
+                - generic [ref=f9e1449]: Standard CV
+                - generic [ref=f9e1450]: Senior
+                - generic [ref=f9e1451]: Hybrid
+              - generic [ref=f9e1452]: Drag to update stage
+            - article "SDET at Nvidia, Closed / Rejected" [ref=f9e1464]:
+              - generic [ref=f9e1465]:
+                - generic [ref=f9e1466]: "N"
+                - generic [ref=f9e1467]:
+                  - heading "SDET" [level=3] [ref=f9e1468]
+                  - generic [ref=f9e1469]: Nvidia
+                - button "Inspect application" [ref=f9e1470] [cursor=pointer]
+              - generic [ref=f9e1475]:
+                - generic [ref=f9e1476]: Closed
+                - generic [ref=f9e1477]: No response
+              - generic [ref=f9e1478]: 21d in stage
+              - generic [ref=f9e1483]:
+                - generic [ref=f9e1484]: Referral
+                - generic [ref=f9e1485]: Tech CV
+                - generic [ref=f9e1486]: Mid
+                - generic [ref=f9e1487]: Remote
+              - generic [ref=f9e1488]: Drag to update stage
+            - article "Product Designer at Ramp, Closed / Rejected" [ref=f9e1500]:
+              - generic [ref=f9e1501]:
+                - generic [ref=f9e1502]: R
+                - generic [ref=f9e1503]:
+                  - heading "Product Designer" [level=3] [ref=f9e1504]
+                  - generic [ref=f9e1505]: Ramp
+                - button "Inspect application" [ref=f9e1506] [cursor=pointer]
+              - generic [ref=f9e1511]:
+                - generic [ref=f9e1512]: Closed
+                - generic [ref=f9e1513]: No response
+              - generic [ref=f9e1514]: 22d in stage
+              - generic [ref=f9e1519]:
+                - generic [ref=f9e1520]: Company Website
+                - generic [ref=f9e1521]: Standard CV
+                - generic [ref=f9e1522]: Senior
+                - generic [ref=f9e1523]: Hybrid
+              - generic [ref=f9e1524]: Drag to update stage
+            - article "Automation Engineer at Brex, Closed / Rejected" [ref=f9e1536]:
+              - generic [ref=f9e1537]:
+                - generic [ref=f9e1538]: B
+                - generic [ref=f9e1539]:
+                  - heading "Automation Engineer" [level=3] [ref=f9e1540]
+                  - generic [ref=f9e1541]: Brex
+                - button "Inspect application" [ref=f9e1542] [cursor=pointer]
+              - generic [ref=f9e1547]:
+                - generic [ref=f9e1548]: Closed
+                - generic [ref=f9e1549]: No response
+              - generic [ref=f9e1550]: 23d in stage
+              - generic [ref=f9e1555]:
+                - generic [ref=f9e1556]: Recruiter
+                - generic [ref=f9e1557]: Tech CV
+                - generic [ref=f9e1558]: Mid
+                - generic [ref=f9e1559]: Hybrid
+              - generic [ref=f9e1560]: Drag to update stage
+            - article "QA Engineer at Canva, Closed / Rejected" [ref=f9e1572]:
+              - generic [ref=f9e1573]:
+                - generic [ref=f9e1574]: C
+                - generic [ref=f9e1575]:
+                  - heading "QA Engineer" [level=3] [ref=f9e1576]
+                  - generic [ref=f9e1577]: Canva
+                - button "Inspect application" [ref=f9e1578] [cursor=pointer]
+              - generic [ref=f9e1583]:
+                - generic [ref=f9e1584]: Closed
+                - generic [ref=f9e1585]: No response
+              - generic [ref=f9e1586]: 24d in stage
+              - generic [ref=f9e1591]:
+                - generic [ref=f9e1592]: LinkedIn
+                - generic [ref=f9e1593]: Standard CV
+                - generic [ref=f9e1594]: Senior
+                - generic [ref=f9e1595]: Remote
+              - generic [ref=f9e1596]: Drag to update stage
+            - article "Software Engineer at Zoom, Closed / Rejected" [ref=f9e1608]:
+              - generic [ref=f9e1609]:
+                - generic [ref=f9e1610]: Z
+                - generic [ref=f9e1611]:
+                  - heading "Software Engineer" [level=3] [ref=f9e1612]
+                  - generic [ref=f9e1613]: Zoom
+                - button "Inspect application" [ref=f9e1614] [cursor=pointer]
+              - generic [ref=f9e1619]:
+                - generic [ref=f9e1620]: Closed
+                - generic [ref=f9e1621]: No response
+              - generic [ref=f9e1622]: 25d in stage
+              - generic [ref=f9e1627]:
+                - generic [ref=f9e1628]: Referral
+                - generic [ref=f9e1629]: Tech CV
+                - generic [ref=f9e1630]: Mid
+                - generic [ref=f9e1631]: Hybrid
+              - generic [ref=f9e1632]: Drag to update stage
+            - article "Data Analyst at Airtable, Closed / Rejected" [ref=f9e1644]:
+              - generic [ref=f9e1645]:
+                - generic [ref=f9e1646]: A
+                - generic [ref=f9e1647]:
+                  - heading "Data Analyst" [level=3] [ref=f9e1648]
+                  - generic [ref=f9e1649]: Airtable
+                - button "Inspect application" [ref=f9e1650] [cursor=pointer]
+              - generic [ref=f9e1655]:
+                - generic [ref=f9e1656]: Closed
+                - generic [ref=f9e1657]: No response
+              - generic [ref=f9e1658]: 26d in stage
+              - generic [ref=f9e1663]:
+                - generic [ref=f9e1664]: Company Website
+                - generic [ref=f9e1665]: Standard CV
+                - generic [ref=f9e1666]: Senior
+                - generic [ref=f9e1667]: Hybrid
+              - generic [ref=f9e1668]: Drag to update stage
+            - article "SDET at Miro, Closed / Rejected" [ref=f9e1680]:
+              - generic [ref=f9e1681]:
+                - generic [ref=f9e1682]: M
+                - generic [ref=f9e1683]:
+                  - heading "SDET" [level=3] [ref=f9e1684]
+                  - generic [ref=f9e1685]: Miro
+                - button "Inspect application" [ref=f9e1686] [cursor=pointer]
+              - generic [ref=f9e1691]:
+                - generic [ref=f9e1692]: Closed
+                - generic [ref=f9e1693]: No response
+              - generic [ref=f9e1694]: 27d in stage
+              - generic [ref=f9e1699]:
+                - generic [ref=f9e1700]: Recruiter
+                - generic [ref=f9e1701]: Tech CV
+                - generic [ref=f9e1702]: Mid
+                - generic [ref=f9e1703]: Remote
+              - generic [ref=f9e1704]: Drag to update stage
+          - button "Add to Closed" [ref=f9e1716] [cursor=pointer]
+      - generic [ref=f9e1719]:
+        - generic [ref=f9e1720]: LIVE PIPELINE
+        - generic [ref=f9e1722]: 43 of 43 applications shown · Drag cards between stages to update your pipeline
+    - generic [ref=f9e1723]:
+      - generic [ref=f9e1724]: JOBTRAIL ✳ MAKE THE NEXT MOVE
+      - generic [ref=f9e1725]: Private by design · Your data stays in this browser

@@ -1,0 +1,182 @@
+- generic [ref=f15e3]:
+  - complementary [ref=f15e4]:
+    - generic [ref=f15e5]:
+      - generic [ref=f15e11]:
+        - text: Jobtrail
+        - generic [ref=f15e12]: YOUR SEARCH, IN MOTION
+      - button "Toggle sidebar" [ref=f15e13] [cursor=pointer]
+    - navigation "Main navigation" [ref=f15e17]:
+      - button "Dashboard" [ref=f15e18] [cursor=pointer]
+      - button "Kanban board" [ref=f15e25] [cursor=pointer]
+      - button "Analytics" [ref=f15e32] [cursor=pointer]
+    - generic [ref=f15e36]:
+      - generic [ref=f15e37]:
+        - generic [ref=f15e38]: WEEKLY GOAL
+        - generic [ref=f15e44]: 1 / 10 applications
+        - generic [ref=f15e46]: 9 to go this week
+      - generic [ref=f15e47]:
+        - generic [ref=f15e48]: JD
+        - generic [ref=f15e49]:
+          - strong [ref=f15e50]: Jamie Davis
+          - generic [ref=f15e51]: Product candidate
+  - main [ref=f15e53]:
+    - generic [ref=f15e54]:
+      - generic [ref=f15e55]:
+        - generic [ref=f15e56]:
+          - text: YOUR WORKSPACE
+          - generic [ref=f15e57]: /
+          - text: KANBAN BOARD
+        - heading "Kanban board · Tuesday, December 1" [level=1] [ref=f15e484]
+        - paragraph [ref=f15e59]: Every application, moving you one step closer.
+      - generic [ref=f15e60]:
+        - generic [ref=f15e61]:
+          - textbox "K" [ref=f15e65]:
+            - /placeholder: Search company or role...
+          - generic [ref=f15e66]: K
+        - button "Add application" [ref=f15e69] [cursor=pointer]
+    - generic [ref=f15e485]:
+      - generic [ref=f15e486]:
+        - generic [ref=f15e487]:
+          - generic [ref=f15e488]: QUICK FILTER
+          - combobox "Filter by source" [ref=f15e492] [cursor=pointer]:
+            - option "All sources" [selected]
+            - option "LinkedIn"
+            - option "Referral"
+            - option "Company Website"
+            - option "Recruiter"
+          - combobox "Filter by resume" [ref=f15e494] [cursor=pointer]:
+            - option "All resumes" [selected]
+            - option "Standard Resume"
+            - option "Tech-focused Resume"
+          - combobox "Filter follow-ups" [ref=f15e496] [cursor=pointer]:
+            - option "Any status" [selected]
+            - option "Due"
+            - option "Not due"
+        - generic [ref=f15e497]:
+          - generic [ref=f15e498]:
+            - textbox "Search role or company..." [ref=f15e502]
+            - generic [ref=f15e503]: ⌘ K
+          - button "Toggle compact board" [ref=f15e504] [cursor=pointer]
+          - button "Add application" [ref=f15e506] [cursor=pointer]
+      - generic [ref=f15e511]:
+        - generic [ref=f15e512]:
+          - generic [ref=f15e513]:
+            - generic [ref=f15e514]:
+              - generic [ref=f15e515]: ↗
+              - heading "Applied" [level=2] [ref=f15e516]
+              - generic [ref=f15e517]: "0"
+            - paragraph [ref=f15e518]: Applications sent
+          - generic [ref=f15e521]:
+            - text: No applications yet
+            - generic [ref=f15e522]: Add one to get started.
+          - button "Add to Applied" [ref=f15e523] [cursor=pointer]
+        - generic [ref=f15e526]:
+          - generic [ref=f15e527]:
+            - generic [ref=f15e528]:
+              - generic [ref=f15e529]: ◌
+              - heading "In Progress" [level=2] [ref=f15e530]
+              - generic [ref=f15e531]: "0"
+            - paragraph [ref=f15e532]: Moving forward
+          - generic [ref=f15e535]:
+            - text: No applications yet
+            - generic [ref=f15e536]: Add one to get started.
+          - button "Add to In Progress" [ref=f15e537] [cursor=pointer]
+        - generic [ref=f15e540]:
+          - generic [ref=f15e541]:
+            - generic [ref=f15e542]:
+              - generic [ref=f15e543]: ↻
+              - heading "Follow Up" [level=2] [ref=f15e544]
+              - generic [ref=f15e545]: "1"
+            - paragraph [ref=f15e546]: Needs a nudge
+            - generic [ref=f15e549]:
+              - generic [ref=f15e550]: "!"
+              - text: 1 follow-up due
+          - article "Test Engineer at Acme QA, Follow Up" [active] [ref=f15e552]:
+            - generic [ref=f15e553]:
+              - generic [ref=f15e554]: A
+              - generic [ref=f15e555]:
+                - heading "Test Engineer" [level=3] [ref=f15e556]
+                - generic [ref=f15e557]: Acme QA
+              - button "Inspect application" [ref=f15e558] [cursor=pointer]
+            - generic [ref=f15e563]: Follow-up
+            - generic [ref=f15e565]: 0d in stage
+            - generic [ref=f15e570]: Follow-up due
+            - generic [ref=f15e573]:
+              - generic [ref=f15e574]: LinkedIn
+              - generic [ref=f15e575]: Standard CV
+              - generic [ref=f15e576]: Senior
+              - generic [ref=f15e577]: Remote
+            - generic [ref=f15e578]: Drag to update stage
+          - button "Add to Follow Up" [ref=f15e590] [cursor=pointer]
+        - generic [ref=f15e593]:
+          - generic [ref=f15e594]:
+            - generic [ref=f15e595]:
+              - generic [ref=f15e596]: ×
+              - heading "Rejected" [level=2] [ref=f15e597]
+              - generic [ref=f15e598]: "0"
+            - paragraph [ref=f15e599]: Closed out
+          - generic [ref=f15e602]:
+            - text: No applications yet
+            - generic [ref=f15e603]: Add one to get started.
+          - button "Add to Rejected" [ref=f15e604] [cursor=pointer]
+        - generic [ref=f15e607]:
+          - generic [ref=f15e608]:
+            - generic [ref=f15e609]:
+              - generic [ref=f15e610]: ✦
+              - heading "Offered" [level=2] [ref=f15e611]
+              - generic [ref=f15e612]: "0"
+            - paragraph [ref=f15e613]: Offer received
+          - generic [ref=f15e616]:
+            - text: No applications yet
+            - generic [ref=f15e617]: Add one to get started.
+          - button "Add to Offered" [ref=f15e618] [cursor=pointer]
+      - generic [ref=f15e621]:
+        - generic [ref=f15e622]: LIVE PIPELINE
+        - generic [ref=f15e624]: 1 of 1 applications shown · Drag cards between stages to update your pipeline
+    - generic [ref=f15e173]:
+      - generic [ref=f15e174]: JOBTRAIL ✳ MAKE THE NEXT MOVE
+      - generic [ref=f15e175]: Private by design · Your data stays in this browser
+  - dialog "Test Engineer" [ref=f15e626]:
+    - generic [ref=f15e627]:
+      - generic [ref=f15e628]:
+        - generic [ref=f15e629]: APPLICATION DETAILS
+        - heading "Test Engineer" [level=2] [ref=f15e630]
+        - paragraph [ref=f15e631]: Acme QA · Senior · Remote
+      - button "Close details" [ref=f15e632] [cursor=pointer]
+    - generic [ref=f15e636]:
+      - generic [ref=f15e637]:
+        - generic [ref=f15e638]:
+          - generic [ref=f15e639]: Current stage
+          - strong [ref=f15e640]: Follow Up
+        - generic [ref=f15e641]:
+          - generic [ref=f15e642]: Time in stage
+          - strong [ref=f15e643]: 0 days
+        - generic [ref=f15e647]:
+          - generic [ref=f15e648]: Date applied
+          - strong [ref=f15e649]: 2026-12-01
+      - generic [ref=f15e652]:
+        - generic [ref=f15e653]:
+          - generic [ref=f15e654]: Source
+          - strong [ref=f15e655]: LinkedIn
+        - generic [ref=f15e656]:
+          - generic [ref=f15e657]: Resume used
+          - strong [ref=f15e658]: Standard Resume
+        - generic [ref=f15e659]:
+          - generic [ref=f15e660]: Recruiter contact
+          - strong [ref=f15e661]: —
+        - generic [ref=f15e662]:
+          - generic [ref=f15e663]: Expected salary
+          - strong [ref=f15e664]: —
+        - generic [ref=f15e665]:
+          - generic [ref=f15e666]: Job posting
+          - generic [ref=f15e667]: No job URL added
+        - generic [ref=f15e668]:
+          - generic [ref=f15e669]: Notes
+          - paragraph [ref=f15e670]: No notes yet.
+      - generic [ref=f15e671]: Stage history
+      - generic [ref=f15e676]:
+        - generic [ref=f15e678]: Follow Up
+        - generic [ref=f15e679]: Dec 1, 2026
+    - generic [ref=f15e680]:
+      - button "Delete application" [ref=f15e681] [cursor=pointer]
+      - button "Edit details" [ref=f15e686] [cursor=pointer]

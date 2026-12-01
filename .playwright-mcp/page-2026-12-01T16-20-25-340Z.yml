@@ -1,0 +1,183 @@
+- generic [ref=f8e3]:
+  - complementary [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - generic [ref=f8e11]:
+        - text: Jobtrail
+        - generic [ref=f8e12]: YOUR SEARCH, IN MOTION
+      - button "Toggle sidebar" [ref=f8e13] [cursor=pointer]
+    - navigation "Main navigation" [ref=f8e17]:
+      - button "Dashboard" [active] [ref=f8e18] [cursor=pointer]
+      - button "Kanban board" [ref=f8e25] [cursor=pointer]
+      - button "Analytics" [ref=f8e32] [cursor=pointer]
+      - button "Interviews" [ref=f8e36] [cursor=pointer]
+    - generic [ref=f8e40]:
+      - generic [ref=f8e41]:
+        - generic [ref=f8e42]: WEEKLY GOAL
+        - generic [ref=f8e48]: 7 / 10 applications
+        - generic [ref=f8e51]: 3 to go this week
+      - generic [ref=f8e52]:
+        - generic [ref=f8e53]: JD
+        - generic [ref=f8e54]:
+          - strong [ref=f8e55]: Jamie Davis
+          - generic [ref=f8e56]: Product candidate
+  - main [ref=f8e58]:
+    - generic [ref=f8e59]:
+      - generic [ref=f8e60]:
+        - generic [ref=f8e61]:
+          - text: YOUR WORKSPACE
+          - generic [ref=f8e62]: /
+          - text: DASHBOARD
+        - heading "Dashboard · Tuesday, December 1" [level=1] [ref=f8e1726]
+        - paragraph [ref=f8e64]: Your search at a glance.
+      - generic [ref=f8e65]:
+        - generic [ref=f8e66]:
+          - textbox "K" [ref=f8e70]:
+            - /placeholder: Search company or role...
+          - generic [ref=f8e71]: K
+        - button "Add application" [ref=f8e74] [cursor=pointer]
+    - generic [ref=f8e1727]:
+      - generic [ref=f8e1728]:
+        - article [ref=f8e1729]:
+          - generic [ref=f8e1730]: Total applications
+          - strong [ref=f8e1736]: "43"
+          - generic [ref=f8e1737]: +7 more than last week
+        - article [ref=f8e1738]:
+          - generic [ref=f8e1739]: In progress
+          - strong [ref=f8e1743]: "13"
+          - generic [ref=f8e1744]: 4 with interviews booked
+        - article [ref=f8e1745]:
+          - generic [ref=f8e1746]: Response rate
+          - strong [ref=f8e1751]: 37%
+          - generic [ref=f8e1752]: 16 of 43 replied
+        - article [ref=f8e1753]:
+          - generic [ref=f8e1754]: Follow-ups due
+          - strong [ref=f8e1760]: "5"
+          - generic [ref=f8e1761]: No reply for 7+ days
+      - generic [ref=f8e1762]:
+        - generic [ref=f8e1763]:
+          - generic [ref=f8e1765]:
+            - text: PIPELINE HEALTH
+            - heading "Time-in-stage metrics" [level=2] [ref=f8e1766]
+          - generic [ref=f8e1767]:
+            - generic [ref=f8e1769]:
+              - strong [ref=f8e1770]: "43"
+              - generic [ref=f8e1771]: total
+            - generic [ref=f8e1772]:
+              - generic [ref=f8e1773]:
+                - generic [ref=f8e1775]: New
+                - generic [ref=f8e1776]: "12"
+                - generic [ref=f8e1777]: 28%
+              - generic [ref=f8e1778]:
+                - generic [ref=f8e1780]: In progress
+                - generic [ref=f8e1781]: "8"
+                - generic [ref=f8e1782]: 19%
+              - generic [ref=f8e1783]:
+                - generic [ref=f8e1785]: Follow up
+                - generic [ref=f8e1786]: "5"
+                - generic [ref=f8e1787]: 12%
+              - generic [ref=f8e1788]:
+                - generic [ref=f8e1790]: Rejected
+                - generic [ref=f8e1791]: "18"
+                - generic [ref=f8e1792]: 42%
+        - generic [ref=f8e1793]:
+          - generic [ref=f8e1795]:
+            - text: WEEKLY VELOCITY
+            - heading "Applications per week" [level=2] [ref=f8e1796]
+          - generic [ref=f8e1797]:
+            - generic [ref=f8e1798]: Oct 11
+            - generic [ref=f8e1802]: Oct 18
+            - generic [ref=f8e1806]:
+              - generic [ref=f8e1807]: "5"
+              - generic [ref=f8e1810]: Oct 25
+            - generic [ref=f8e1811]:
+              - generic [ref=f8e1812]: "10"
+              - generic [ref=f8e1815]: Nov 1
+            - generic [ref=f8e1816]:
+              - generic [ref=f8e1817]: "11"
+              - generic [ref=f8e1820]: Nov 8
+            - generic [ref=f8e1821]:
+              - generic [ref=f8e1822]: "8"
+              - generic [ref=f8e1825]: Nov 15
+            - generic [ref=f8e1826]:
+              - generic [ref=f8e1827]: "6"
+              - generic [ref=f8e1830]: Nov 22
+            - generic [ref=f8e1831]:
+              - generic [ref=f8e1832]: "3"
+              - generic [ref=f8e1835]: Nov 29
+          - generic [ref=f8e1836]: 7 applications added in the last 7 days
+        - generic [ref=f8e1840]:
+          - generic [ref=f8e1841]:
+            - generic [ref=f8e1842]:
+              - text: KEEP THE MOMENTUM
+              - heading "In progress" [level=2] [ref=f8e1843]
+            - button "View on board" [ref=f8e1844] [cursor=pointer]
+          - generic [ref=f8e1847]:
+            - button "F Product Designer Figma Interview 8 days" [ref=f8e1848] [cursor=pointer]:
+              - generic [ref=f8e1849]: F
+              - generic [ref=f8e1850]:
+                - generic [ref=f8e1851]: Product Designer
+                - generic [ref=f8e1852]: Figma
+              - generic [ref=f8e1853]: Interview
+              - generic [ref=f8e1854]: 8 days
+            - button "C Security QA Engineer CrowdStrike Interview 8 days" [ref=f8e1855] [cursor=pointer]:
+              - generic [ref=f8e1856]: C
+              - generic [ref=f8e1857]:
+                - generic [ref=f8e1858]: Security QA Engineer
+                - generic [ref=f8e1859]: CrowdStrike
+              - generic [ref=f8e1860]: Interview
+              - generic [ref=f8e1861]: 8 days
+            - button "G Test Architect Google Follow up now 8 days" [ref=f8e1862] [cursor=pointer]:
+              - generic [ref=f8e1863]: G
+              - generic [ref=f8e1864]:
+                - generic [ref=f8e1865]: Test Architect
+                - generic [ref=f8e1866]: Google
+              - generic [ref=f8e1867]: Follow up now
+              - generic [ref=f8e1868]: 8 days
+            - button "O Data Analyst Orbit Follow up now 7 days" [ref=f8e1869] [cursor=pointer]:
+              - generic [ref=f8e1870]: O
+              - generic [ref=f8e1871]:
+                - generic [ref=f8e1872]: Data Analyst
+                - generic [ref=f8e1873]: Orbit
+              - generic [ref=f8e1874]: Follow up now
+              - generic [ref=f8e1875]: 7 days
+        - generic [ref=f8e1876]:
+          - generic [ref=f8e1878]:
+            - text: CONVERSION & CHANNELS
+            - heading "Hiring funnel & source ROI" [level=2] [ref=f8e1879]
+          - generic [ref=f8e1880]:
+            - generic [ref=f8e1881]:
+              - generic [ref=f8e1882]: Applied
+              - generic [ref=f8e1885]: "43"
+            - generic [ref=f8e1886]:
+              - generic [ref=f8e1887]: Screened
+              - generic [ref=f8e1890]: "13"
+            - generic [ref=f8e1891]:
+              - generic [ref=f8e1892]: Interviewed
+              - generic [ref=f8e1895]: "5"
+            - generic [ref=f8e1896]:
+              - generic [ref=f8e1897]: Offered
+              - generic [ref=f8e1900]: "1"
+          - generic [ref=f8e1902]:
+            - generic [ref=f8e1903]:
+              - generic [ref=f8e1904]: Referral
+              - generic [ref=f8e1905]: "12"
+              - generic [ref=f8e1906]: 50% replied
+            - generic [ref=f8e1907]:
+              - generic [ref=f8e1908]: LinkedIn
+              - generic [ref=f8e1909]: "14"
+              - generic [ref=f8e1910]: 36% replied
+            - generic [ref=f8e1911]:
+              - generic [ref=f8e1912]: Company Website
+              - generic [ref=f8e1913]: "9"
+              - generic [ref=f8e1914]: 22% replied
+            - generic [ref=f8e1915]:
+              - generic [ref=f8e1916]: Recruiter
+              - generic [ref=f8e1917]: "8"
+              - generic [ref=f8e1918]: 38% replied
+      - generic [ref=f8e1919]:
+        - generic [ref=f8e1920]: LIVE FROM YOUR KANBAN BOARD
+        - button "Explore analytics" [ref=f8e1922] [cursor=pointer]
+        - generic [ref=f8e1925]: Every figure is calculated from your application cards.
+    - generic [ref=f8e1723]:
+      - generic [ref=f8e1724]: JOBTRAIL ✳ MAKE THE NEXT MOVE
+      - generic [ref=f8e1725]: Private by design · Your data stays in this browser

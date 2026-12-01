@@ -1,0 +1,92 @@
+- generic [ref=f9e3]:
+  - complementary [ref=f9e4]:
+    - generic [ref=f9e5]:
+      - generic [ref=f9e11]:
+        - text: Jobtrail
+        - generic [ref=f9e12]: YOUR SEARCH, IN MOTION
+      - button "Toggle sidebar" [ref=f9e13] [cursor=pointer]
+    - navigation "Main navigation" [ref=f9e17]:
+      - button "Dashboard" [ref=f9e18] [cursor=pointer]
+      - button "Kanban board" [ref=f9e25] [cursor=pointer]
+      - button "Analytics" [ref=f9e32] [cursor=pointer]
+      - button "Interviews" [active] [ref=f9e36] [cursor=pointer]
+    - generic [ref=f9e40]:
+      - generic [ref=f9e41]:
+        - generic [ref=f9e42]: WEEKLY GOAL
+        - generic [ref=f9e48]: 7 / 10 applications
+        - generic [ref=f9e51]: 3 to go this week
+      - generic [ref=f9e52]:
+        - generic [ref=f9e53]: JD
+        - generic [ref=f9e54]:
+          - strong [ref=f9e55]: Jamie Davis
+          - generic [ref=f9e56]: Product candidate
+  - main [ref=f9e58]:
+    - generic [ref=f9e59]:
+      - generic [ref=f9e60]:
+        - generic [ref=f9e61]:
+          - text: YOUR WORKSPACE
+          - generic [ref=f9e62]: /
+          - text: INTERVIEWS
+        - heading "Interviews · Tuesday, December 1" [level=1] [ref=f9e1845]
+        - paragraph [ref=f9e64]: Your upcoming conversations and next steps.
+      - generic [ref=f9e65]:
+        - generic [ref=f9e1846]:
+          - textbox "K" [ref=f9e1850]:
+            - /placeholder: Search company or role...
+          - generic [ref=f9e1851]: K
+        - button "Add application" [ref=f9e74] [cursor=pointer]
+    - generic [ref=f9e1854]:
+      - generic [ref=f9e1855]:
+        - generic [ref=f9e1856]:
+          - generic [ref=f9e1857]: YOUR CALENDAR
+          - heading "Interviews" [level=2] [ref=f9e1858]
+          - paragraph [ref=f9e1859]: Keep your conversations, rounds, and prep in one place.
+        - generic [ref=f9e1860]: 4 scheduled
+      - generic [ref=f9e1865]:
+        - button "02 Dec Backend Developer Apple · Senior Time to be confirmed Interview round Remote" [ref=f9e1866] [cursor=pointer]:
+          - generic [ref=f9e1867]:
+            - generic [ref=f9e1868]: "02"
+            - generic [ref=f9e1869]: Dec
+          - generic [ref=f9e1870]:
+            - generic [ref=f9e1871]: Backend Developer
+            - generic [ref=f9e1872]: Apple · Senior
+            - generic [ref=f9e1873]:
+              - generic [ref=f9e1874]: Time to be confirmed
+              - generic [ref=f9e1878]: Interview round
+          - generic [ref=f9e1882]: Remote
+        - button "02 Dec Product Designer Figma · Mid Time to be confirmed Interview round Hybrid" [ref=f9e1891] [cursor=pointer]:
+          - generic [ref=f9e1892]:
+            - generic [ref=f9e1893]: "02"
+            - generic [ref=f9e1894]: Dec
+          - generic [ref=f9e1895]:
+            - generic [ref=f9e1896]: Product Designer
+            - generic [ref=f9e1897]: Figma · Mid
+            - generic [ref=f9e1898]:
+              - generic [ref=f9e1899]: Time to be confirmed
+              - generic [ref=f9e1903]: Interview round
+          - generic [ref=f9e1907]: Hybrid
+        - button "02 Dec Security QA Engineer CrowdStrike · Mid Time to be confirmed Interview round Remote" [ref=f9e1916] [cursor=pointer]:
+          - generic [ref=f9e1917]:
+            - generic [ref=f9e1918]: "02"
+            - generic [ref=f9e1919]: Dec
+          - generic [ref=f9e1920]:
+            - generic [ref=f9e1921]: Security QA Engineer
+            - generic [ref=f9e1922]: CrowdStrike · Mid
+            - generic [ref=f9e1923]:
+              - generic [ref=f9e1924]: Time to be confirmed
+              - generic [ref=f9e1928]: Interview round
+          - generic [ref=f9e1932]: Remote
+        - button "02 Dec QA Lead Nova Labs · Senior Time to be confirmed Interview round Hybrid" [ref=f9e1941] [cursor=pointer]:
+          - generic [ref=f9e1942]:
+            - generic [ref=f9e1943]: "02"
+            - generic [ref=f9e1944]: Dec
+          - generic [ref=f9e1945]:
+            - generic [ref=f9e1946]: QA Lead
+            - generic [ref=f9e1947]: Nova Labs · Senior
+            - generic [ref=f9e1948]:
+              - generic [ref=f9e1949]: Time to be confirmed
+              - generic [ref=f9e1953]: Interview round
+          - generic [ref=f9e1957]: Hybrid
+    - generic [ref=f9e1723]:
+      - generic [ref=f9e1724]: JOBTRAIL ✳ MAKE THE NEXT MOVE
+      - generic [ref=f9e1725]: Private by design · Your data stays in this browser

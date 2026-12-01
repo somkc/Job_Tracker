@@ -1,0 +1,143 @@
+- generic [ref=f20e3]:
+  - complementary [ref=f20e4]:
+    - generic [ref=f20e5]:
+      - generic [ref=f20e11]:
+        - text: Jobtrail
+        - generic [ref=f20e12]: YOUR SEARCH, IN MOTION
+      - button "Toggle sidebar" [ref=f20e13] [cursor=pointer]
+    - navigation "Main navigation" [ref=f20e17]:
+      - button "Search Insights" [active] [ref=f20e18] [cursor=pointer]
+      - button "Application Pipeline" [ref=f20e25] [cursor=pointer]
+      - button "Analytics" [ref=f20e32] [cursor=pointer]
+    - generic [ref=f20e37]:
+      - generic [ref=f20e38]: WEEKLY GOAL
+      - generic [ref=f20e44]: 0 / 10 applications
+      - generic [ref=f20e46]: 10 to go this week
+  - main [ref=f20e47]:
+    - generic [ref=f20e48]:
+      - generic [ref=f20e49]:
+        - generic [ref=f20e50]:
+          - text: YOUR WORKSPACE
+          - generic [ref=f20e51]: /
+          - text: SEARCH INSIGHTS
+        - heading "Search Insights · Tuesday, December 1" [level=1] [ref=f20e170]
+        - paragraph [ref=f20e53]: Your search at a glance.
+      - generic [ref=f20e54]:
+        - generic [ref=f20e55]:
+          - textbox "K" [ref=f20e59]:
+            - /placeholder: Search company or role...
+          - generic [ref=f20e60]: K
+        - button "Add application" [ref=f20e63] [cursor=pointer]
+    - generic [ref=f20e171]:
+      - generic [ref=f20e172]:
+        - article [ref=f20e173]:
+          - generic [ref=f20e174]: Total applications
+          - strong [ref=f20e180]: "0"
+          - generic [ref=f20e181]: +0 more than last week
+        - article [ref=f20e182]:
+          - generic [ref=f20e183]: In progress
+          - strong [ref=f20e187]: "0"
+          - generic [ref=f20e188]: Applications moving forward
+        - article [ref=f20e189]:
+          - generic [ref=f20e190]: Response rate
+          - strong [ref=f20e195]: 0%
+          - generic [ref=f20e196]: 0 of 0 replied
+        - article [ref=f20e197]:
+          - generic [ref=f20e198]: Follow-ups due
+          - strong [ref=f20e204]: "0"
+          - generic [ref=f20e205]: In Follow Up / Hold or overdue
+      - generic [ref=f20e206]:
+        - generic [ref=f20e207]:
+          - generic [ref=f20e209]:
+            - text: PIPELINE HEALTH
+            - heading "Time-in-stage metrics" [level=2] [ref=f20e210]
+          - generic [ref=f20e211]:
+            - generic [ref=f20e213]:
+              - strong [ref=f20e214]: "0"
+              - generic [ref=f20e215]: total
+            - generic [ref=f20e216]:
+              - generic [ref=f20e217]:
+                - generic [ref=f20e219]: Applied
+                - generic [ref=f20e220]: "0"
+                - generic [ref=f20e221]: 0%
+              - generic [ref=f20e222]:
+                - generic [ref=f20e224]: In progress
+                - generic [ref=f20e225]: "0"
+                - generic [ref=f20e226]: 0%
+              - generic [ref=f20e227]:
+                - generic [ref=f20e229]: Follow Up / Hold
+                - generic [ref=f20e230]: "0"
+                - generic [ref=f20e231]: 0%
+              - generic [ref=f20e232]:
+                - generic [ref=f20e234]: Rejected
+                - generic [ref=f20e235]: "0"
+                - generic [ref=f20e236]: 0%
+              - generic [ref=f20e237]:
+                - generic [ref=f20e239]: Offered
+                - generic [ref=f20e240]: "0"
+                - generic [ref=f20e241]: 0%
+        - generic [ref=f20e242]:
+          - generic [ref=f20e244]:
+            - text: WEEKLY VELOCITY
+            - heading "Applications per week" [level=2] [ref=f20e245]
+          - generic [ref=f20e246]:
+            - generic [ref=f20e247]: Oct 11
+            - generic [ref=f20e251]: Oct 18
+            - generic [ref=f20e255]: Oct 25
+            - generic [ref=f20e259]: Nov 1
+            - generic [ref=f20e263]: Nov 8
+            - generic [ref=f20e267]: Nov 15
+            - generic [ref=f20e271]: Nov 22
+            - generic [ref=f20e275]: Nov 29
+          - generic [ref=f20e279]: 0 applications added in the last 7 days
+        - generic [ref=f20e283]:
+          - generic [ref=f20e284]:
+            - generic [ref=f20e285]:
+              - text: KEEP THE MOMENTUM
+              - heading "In progress" [level=2] [ref=f20e286]
+            - button "View on board" [ref=f20e287] [cursor=pointer]
+          - generic [ref=f20e290]: Applications in progress will appear here.
+        - generic [ref=f20e291]:
+          - generic [ref=f20e293]:
+            - text: CONVERSION & CHANNELS
+            - heading "Hiring funnel & source ROI" [level=2] [ref=f20e294]
+          - generic [ref=f20e295]:
+            - generic [ref=f20e296]:
+              - generic [ref=f20e297]: Applied
+              - generic [ref=f20e299]: "0"
+            - generic [ref=f20e300]:
+              - generic [ref=f20e301]: In Progress
+              - generic [ref=f20e303]: "0"
+            - generic [ref=f20e304]:
+              - generic [ref=f20e305]: Follow Up / Hold
+              - generic [ref=f20e307]: "0"
+            - generic [ref=f20e308]:
+              - generic [ref=f20e309]: Rejected
+              - generic [ref=f20e311]: "0"
+            - generic [ref=f20e312]:
+              - generic [ref=f20e313]: Offered
+              - generic [ref=f20e315]: "0"
+          - generic [ref=f20e317]:
+            - generic [ref=f20e318]:
+              - generic [ref=f20e319]: LinkedIn
+              - generic [ref=f20e320]: "0"
+              - generic [ref=f20e321]: 0% replied
+            - generic [ref=f20e322]:
+              - generic [ref=f20e323]: Referral
+              - generic [ref=f20e324]: "0"
+              - generic [ref=f20e325]: 0% replied
+            - generic [ref=f20e326]:
+              - generic [ref=f20e327]: Company Website
+              - generic [ref=f20e328]: "0"
+              - generic [ref=f20e329]: 0% replied
+            - generic [ref=f20e330]:
+              - generic [ref=f20e331]: Recruiter
+              - generic [ref=f20e332]: "0"
+              - generic [ref=f20e333]: 0% replied
+      - generic [ref=f20e334]:
+        - generic [ref=f20e335]: LIVE FROM YOUR APPLICATION PIPELINE
+        - button "Explore analytics" [ref=f20e337] [cursor=pointer]
+        - generic [ref=f20e340]: Every figure is calculated from your application cards.
+    - generic [ref=f20e167]:
+      - generic [ref=f20e168]: JOBTRAIL ✳ MAKE THE NEXT MOVE
+      - generic [ref=f20e169]: Private by design · Your data stays in this browser
